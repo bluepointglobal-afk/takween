@@ -20,9 +20,9 @@ from replicate import run, data_uri
 
 # Verify prices on the model pages before quoting; these are Dec 2026 figures (see reference/costs.md).
 TIERS = {
-    # Takween $3 cap: high-quality stills (nano-banana-pro) + cheap image-to-video (seedance-1-lite 720p, ≈ $0.036/s, approx.)
-    "draft": {"image": ("google/nano-banana-pro", 0.15, {"resolution": "2K", "aspect_ratio": "16:9", "output_format": "png"}),
-              "video": ("bytedance/seedance-1-lite", 0.036, {"resolution": "720p", "duration": 5})},
+    # Takween $3 cap (approved): nano-banana stills + Kling 2.5 Turbo Pro image-to-video (≈ $0.07/s, approx.)
+    "draft": {"image": ("google/nano-banana", 0.04, {"aspect_ratio": "16:9", "output_format": "png"}),
+              "video": ("kwaivgi/kling-v2.5-turbo-pro", 0.07, {"duration": 5})},
     "final": {"image": ("google/nano-banana-pro", 0.15, {"resolution": "2K", "aspect_ratio": "16:9", "output_format": "png"}),
               "video": ("google/veo-3.1", 0.20, {"resolution": "1080p", "duration": 8})},
 }
@@ -75,14 +75,18 @@ def main():
     elif a.step == "shots":
         model, price, extra = T["video"]
         names = todo(pick(brief.SHOTS), lambda k: f"assets/footage/{k}.mp4")
-        quote([f"{k}: {model} {extra['resolution']} {extra['duration']}s" + (" (first+last frame)" if brief.SHOTS[k][1] else "") for k in names],
+        quote([f"{k}: {model} {extra.get('resolution','')} {extra['duration']}s" + (" (first+last frame)" if brief.SHOTS[k][1] else "") for k in names],
               price * extra["duration"] * len(names))
         if not a.yes: return print("\nNothing spent. Re-run with --yes once the user approves.")
         def go(k):
             first, last, prompt = brief.SHOTS[k]
-            inp = {"prompt": prompt + MOTION, "image": data_uri(f"assets/keyframes/{first}.png"), **extra}
-            if model.startswith("google/veo"): inp |= {"aspect_ratio": "16:9", "generate_audio": False, "negative_prompt": NEG}
-            if last: inp["last_frame_image" if "seedance" in model else "last_frame"] = data_uri(f"assets/keyframes/{last}.png")
+            img = data_uri(f"assets/keyframes/{first}.png")
+            if "kling" in model:
+                inp = {"prompt": prompt + MOTION, "start_image": img, "aspect_ratio": "16:9", "negative_prompt": NEG, **extra}
+                if last: inp["end_image"] = data_uri(f"assets/keyframes/{last}.png")
+            else:
+                inp = {"prompt": prompt + MOTION, "image": img, "aspect_ratio": "16:9", "generate_audio": False, "negative_prompt": NEG, **extra}
+                if last: inp["last_frame"] = data_uri(f"assets/keyframes/{last}.png")
             try: return run(model, inp, f"assets/footage/{k}.mp4", poll=10)
             except Exception as e: print("FAILED", k, e)
         with ThreadPoolExecutor(2) as ex: list(ex.map(go, names))  # ≤2 at once: new accounts hit 429 otherwise

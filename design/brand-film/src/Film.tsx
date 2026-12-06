@@ -57,7 +57,7 @@ const EndCard: React.FC<{ cut: Cut; portrait: boolean }> = ({ cut, portrait }) =
   const logo = ramp(t, logoAt, logoAt + 1.3);
   const tag = ramp(t, taglineAt, taglineAt + 1.2);
   const out = ramp(t, cut.duration - 0.7, cut.duration, 1, 0);
-  const w = portrait ? 780 : 820;
+  const w = portrait ? 820 : 760;
   return (
     <AbsoluteFill style={{ opacity: out }}>
       <AbsoluteFill style={{ opacity: veil, backdropFilter: `blur(${veil * 14}px)`,
@@ -65,7 +65,7 @@ const EndCard: React.FC<{ cut: Cut; portrait: boolean }> = ({ cut, portrait }) =
       <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", flexDirection: "column", gap: portrait ? 64 : 46 }}>
         <Img src={staticFile(BRAND.logo)}
           style={{ width: w, opacity: logo, transform: `translateY(${(1 - logo) * 16}px) scale(${0.97 + 0.03 * logo})`, filter: `blur(${(1 - logo) * 6}px)` }} />
-        <div style={{ fontFamily: BRAND.taglineFont, fontStyle: "italic", fontWeight: 500, fontSize: portrait ? 64 : 58, color: BRAND.taglineColor,
+        <div style={{ fontFamily: BRAND.taglineFont, fontStyle: "italic", fontWeight: 500, fontSize: portrait ? 72 : 64, color: BRAND.taglineColor,
           letterSpacing: `${0.02 + (1 - tag) * 0.08}em`, opacity: tag, transform: `translateY(${(1 - tag) * 10}px)` }}>
           {BRAND.tagline}
         </div>
@@ -73,6 +73,27 @@ const EndCard: React.FC<{ cut: Cut; portrait: boolean }> = ({ cut, portrait }) =
     </AbsoluteFill>
   );
 };
+
+// small gold proof line (Jost caps), lower third
+const Caption: React.FC<{ text: string; len: number; portrait: boolean }> = ({ text, len, portrait }) => {
+  const t = useCurrentFrame() / FPS;
+  const a = Math.min(ramp(t, 0, 0.6), ramp(t, len - 0.6, len, 1, 0));
+  return (
+    <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "center", paddingBottom: portrait ? 360 : 110 }}>
+      <div style={{ fontFamily: "Jost", fontWeight: 500, fontSize: portrait ? 30 : 30, letterSpacing: `${0.28 - 0.06 * a}em`,
+        color: "#E5B94E", opacity: a, textAlign: "center", maxWidth: portrait ? 900 : 1600, lineHeight: 1.6,
+        textShadow: "0 2px 18px rgba(0,0,0,0.7)" }}>{text}</div>
+    </AbsoluteFill>
+  );
+};
+
+// the METRAS watermark: every frame, every cut, above everything
+const Watermark: React.FC<{ portrait: boolean }> = ({ portrait }) => (
+  <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "flex-end", padding: portrait ? "0 56px 120px 0" : "0 64px 52px 0", pointerEvents: "none" }}>
+    <div style={{ fontFamily: "Jost", fontWeight: 600, fontSize: portrait ? 34 : 30, letterSpacing: "0.32em", color: "rgba(255,255,255,0.38)",
+      textShadow: "0 1px 6px rgba(0,0,0,0.35)" }}>{BRAND.watermark}</div>
+  </AbsoluteFill>
+);
 
 // ── sound ────────────────────────────────────────────────────────────────────
 const s2f = (s: number) => Math.round(s * FPS);
@@ -116,11 +137,17 @@ export const Film: React.FC<{ cut: Cut }> = ({ cut }) => {
           </Sequence>
         ))}
         <Grade />
+        {(cut.captions ?? []).map((c, i) => (
+          <Sequence key={`c${i}`} from={s2f(c.from)} durationInFrames={s2f(c.to - c.from)}>
+            <Caption text={c.text} len={c.to - c.from} portrait={portrait} />
+          </Sequence>
+        ))}
         <Sequence from={s2f(cut.endCard.at)}>
           <EndCard cut={cut} portrait={portrait} />
         </Sequence>
         {/* fade up from black */}
         <AbsoluteFill style={{ background: "black", opacity: interpolate(useCurrentFrame(), [0, 18], [1, 0], { extrapolateRight: "clamp" }) }} />
+        <Watermark portrait={portrait} />
       </AbsoluteFill>
       {cut.music.map((c, i) => <Sound key={`m${i}`} c={c} duck={duck} />)}
       {cut.sfx.map((c, i) => <Sound key={`s${i}`} c={c} />)}

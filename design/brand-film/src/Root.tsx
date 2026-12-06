@@ -5,7 +5,8 @@ import { BRAND, FPS, MASTER, TEASER } from "./timeline";
 
 // the tagline face: put the brand's woff2 in public/fonts/tagline-font.woff2
 const fonts = `@font-face { font-family: "${BRAND.taglineFont}"; font-style: italic; font-weight: 400 800;
-  src: url(${staticFile("fonts/tagline-font.woff2")}) format("woff2"); }`;
+  src: url(${staticFile("fonts/tagline-font.woff2")}) format("woff2"); }
+  @font-face { font-family: "Jost"; font-weight: 100 900; src: url(${staticFile("fonts/jost.woff2")}) format("woff2"); }`;
 
 // Authored at 1920×1080 / 1080×1920. The 4K master renders "Master" with --scale=2.
 export const Root: React.FC = () => (

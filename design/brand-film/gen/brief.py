@@ -41,7 +41,7 @@ SHOTS = {
     "s1": ("k1", None, "Slow descending drone push forward over the plaza; the crowd keeps flowing steadily; dawn light slowly brightens."),
     "s2": ("k2", None, "Slow rack focus from the sensor to the crowd behind; the gold LED blinks softly twice; people walk past."),
     "s3": ("k3", None, "Very slow push-in on the man; the flow lines on the video wall move gently; he narrows his eyes slightly, then a calm small nod."),
-    "s4": ("k4", None, "Steady slow glide following the man as he walks away down the aisle; LEDs flicker gently; reflections slide on the floor."),
+    "s4": ("k4", None, "Steady slow dolly back as the man walks calmly toward camera down the aisle; LEDs flicker gently; reflections slide on the floor."),
     "s5": ("k5", None, "Low smooth tracking shot alongside the robot gliding forward; the guest in the background smiles and turns her head to follow it."),
     "s6": ("k6", None, "Slow arc around the man; city lights twinkle and spread across the skyline; a gentle breeze moves his jacket; a small proud smile."),
 }
@@ -53,7 +53,7 @@ VO = ["Millions of people. One moment.",
       "Powered by infrastructure that never sleeps.",
       "Machines that serve, so people can simply live.",
       "Built in the Kingdom. Proven by the world.",
-      "Takween.",
+      "Tackween.",   # respelled: "Takween" was heard as "Takwin", "Tak-ween" as "Tuck Wayne"; "Tackween" → "Takween"
       "Infrastructure intelligence."]
 VOICE = {"id": "JBFqnCBsd6RMkjVDRZzb", "model": "eleven_multilingual_v2",
          "settings": {"stability": 0.55, "similarity_boost": 0.8, "style": 0.25, "use_speaker_boost": True, "speed": 0.9}}
