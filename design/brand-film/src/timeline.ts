@@ -3,7 +3,7 @@ export const FPS = 24;
 
 // ── brand (from the Takween site: gold #CA8A04 / #E5B94E on warm black #0A0A08, Cormorant Garamond + Jost)
 export const BRAND = {
-  logo: "brand/logo-gold.png",             // the OFFICIAL file (img/takween-logo-gold.png, cropped)
+  logo: "brand/logo-green.png",            // the OFFICIAL logo (img/takween-logo-gold.png) recoloured to the green brand version
   tagline: "Infrastructure Intelligence.",
   taglineFont: "Cormorant Garamond",
   taglineColor: "#F5F0E8",
