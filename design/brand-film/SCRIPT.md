@@ -42,13 +42,17 @@ one hit and a warm resolving chord under the logo. Instrumental. Music ducks und
 4. **Sound:** VO (7 lines), one 40 s score, ~6 sound effects.
 5. **Edit + render** (local, free): 16:9 draft for review → 16:9 1080p + 9:16 1080p, METRAS watermark burned in.
 
-## Expected cost (Replicate, USD; prices approximate, checked before running)
+## Expected cost — capped at $3 (Replicate, USD, approximate)
 
-| Option | Images | Video | Total |
+| Step | Model | Count | Cost |
 |---|---|---|---|
-| **A · Cheap run (recommended)** | 8 × nano-banana-pro 2K ($0.15) = $1.20 | 6 × 5 s veo-3.1-fast 720p (≈ $0.10/s) = $3.00 | **≈ $4.20** (+≈ $1 retry buffer, cap $5.50) |
-| B · Cheapest, stills only | 8 × nano-banana-pro 2K = $1.20 | none: slow cinematic moves on stills | **≈ $1.20** |
-| C · Final quality (later, approved shots only) | same | 6 × 8 s veo-3.1 1080p ($1.60) = $9.60 | **≈ $10.80** |
+| Character reference | google/nano-banana-pro 2K ($0.15) | 1 | $0.15 |
+| Keyframes (scenes 1–6) | google/nano-banana-pro 2K ($0.15) | 6 | $0.90 |
+| Video shots | bytedance/seedance-1-lite 720p, 5 s (≈ $0.036/s) | 6 | ≈ $1.08 |
+| **Total** | | | **≈ $2.13** (≈ $0.87 left for redos; hard stop at $3) |
+
+Seedance-1-lite replaces Veo 3.1 Fast (≈ $3.00 for the same six shots). It is a lighter model: motion is simpler,
+but it is image-to-video, so the look comes from the high-quality stills.
 
 Sound is on the ElevenLabs plan already connected (≈ 250 VO characters, one 40 s music generation, ~6 SFX); no
 extra Replicate cost. Rendering is local and free.

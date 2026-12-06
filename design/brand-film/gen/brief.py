@@ -1,0 +1,81 @@
+"""Takween — "The Invisible Layer" (40 s). See ../SCRIPT.md for the approved beat table.
+   Budget cap: $3 on Replicate (1 ref + 6 keyframes on nano-banana-pro, 6 × 5 s on seedance-1-lite 720p)."""
+
+LOOK = ("Photorealistic cinematic film still, shot on ARRI Alexa with anamorphic lens, shallow depth of field, gentle film grain, "
+        "premium colour grade of deep warm blacks and rich gold highlights with cool blue-teal accents, natural skin texture, "
+        "no text, no readable writing, no logos, no watermarks, no religious symbols.")
+
+CHARACTERS = {
+    "engineer": ("a Saudi operations engineer in his early 30s, short neat black beard, short dark hair, warm brown skin, calm focused eyes, "
+                 "wearing a charcoal-grey technical jacket over a crisp white collared shirt, a slim black lanyard with a small gold ID card"),
+}
+
+REFS = {
+    "characters": (f"Character reference sheet on a plain dark warm grey background: {CHARACTERS['engineer']}, shown full body front view, "
+                   f"three-quarter view and a head-and-shoulders close-up with a calm, confident half-smile. Even soft studio light. {LOOK}"),
+}
+
+KEEP = f"Keep the man exactly as in the character reference sheet: same face, beard, hair and clothes ({CHARACTERS['engineer']}). "
+
+KEYFRAMES = {
+    "k1": ([], "High aerial view at blue-hour dawn over a vast modern stone plaza in a Saudi city, framed by elegant sandstone colonnades and "
+               "palm trees; thousands of tiny people in white and colourful clothing flow across it like a river, warm golden lamp light "
+               "glowing along the walkways, first light on the horizon. Epic, calm, majestic. " + LOOK),
+    "k2": ([], "Extreme macro close-up: a small sleek matte-black sensor device mounted on a warm sandstone pillar, one tiny glowing gold LED; "
+               "behind it, completely out of focus, a dense crowd of people walking in soft golden dawn light, bokeh. " + LOOK),
+    "k3": (["characters"], KEEP + "Only this man appears. Medium close-up, three-quarter profile: he sits in a dark modern command centre, his "
+               "face lit warm gold by a large curved video wall of abstract glowing crowd-flow heat maps and flowing particle lines (no "
+               "readable text or numbers). He leans slightly forward, calm and focused. Dark room, gold and teal glow. " + LOOK),
+    "k4": (["characters"], KEEP + "Only this man appears. Wide symmetrical shot down a long hyperscale data-centre cold aisle: endless black "
+               "server racks with tiny blue LEDs on both sides, a thin warm gold light strip along the ceiling, polished floor reflections; "
+               "the man walks away from camera down the centre of the aisle. " + LOOK),
+    "k5": ([], "Low-angle tracking shot in a luxurious modern Riyadh hotel lobby with warm marble, brass details and soft gold light: a sleek "
+               "white autonomous service robot with a small tray gliding across the floor; in the soft background an elegantly dressed "
+               "guest smiles as it passes. Premium hospitality, calm, futuristic. " + LOOK),
+    "k6": (["characters"], KEEP + "Only this man appears. Dusk, wide shot: he stands on a high modern rooftop terrace with a glass railing, "
+               "seen in three-quarter profile, looking out over the Riyadh skyline with illuminated modern skyscrapers and city lights "
+               "glowing gold below, deep blue sky with the last orange glow on the horizon. A small proud smile. " + LOOK),
+}
+
+SHOTS = {
+    "s1": ("k1", None, "Slow descending drone push forward over the plaza; the crowd keeps flowing steadily; dawn light slowly brightens."),
+    "s2": ("k2", None, "Slow rack focus from the sensor to the crowd behind; the gold LED blinks softly twice; people walk past."),
+    "s3": ("k3", None, "Very slow push-in on the man; the flow lines on the video wall move gently; he narrows his eyes slightly, then a calm small nod."),
+    "s4": ("k4", None, "Steady slow glide following the man as he walks away down the aisle; LEDs flicker gently; reflections slide on the floor."),
+    "s5": ("k5", None, "Low smooth tracking shot alongside the robot gliding forward; the guest in the background smiles and turns her head to follow it."),
+    "s6": ("k6", None, "Slow arc around the man; city lights twinkle and spread across the skyline; a gentle breeze moves his jacket; a small proud smile."),
+}
+
+# Voiceover: one line per beat, brand name and tagline last.
+VO = ["Millions of people. One moment.",
+      "Every step, counted.",
+      "Every flow, understood — before it becomes a risk.",
+      "Powered by infrastructure that never sleeps.",
+      "Machines that serve, so people can simply live.",
+      "Built in the Kingdom. Proven by the world.",
+      "Takween.",
+      "Infrastructure intelligence."]
+VOICE = {"id": "JBFqnCBsd6RMkjVDRZzb", "model": "eleven_multilingual_v2",
+         "settings": {"stability": 0.55, "similarity_boost": 0.8, "style": 0.25, "use_speaker_boost": True, "speed": 0.9}}
+
+MUSIC = {
+    "positive_global_styles": ["modern cinematic", "epic yet restrained", "confident", "inspiring", "deep synth pulse", "warm strings",
+                               "big cinematic drums", "subtle Middle Eastern oud texture", "100 bpm", "instrumental"],
+    "negative_global_styles": ["vocals", "singing", "sad", "cheesy", "lo-fi", "distortion"],
+    "sections": [("Dawn", 6000, ["deep synth pulse alone", "airy pad", "anticipation"]),
+                 ("Sense", 5000, ["ticking pulse", "light plucks", "rising"]),
+                 ("Command", 6000, ["strings enter", "kick drum enters", "building"]),
+                 ("Power", 6000, ["full drums", "driving rhythm", "momentum"]),
+                 ("Serve", 6000, ["groove continues", "oud motif", "elegant"]),
+                 ("Proof", 6000, ["full peak", "soaring strings", "riser into a powerful hit"]),
+                 ("Reveal", 5000, ["one deep cinematic hit at the start", "warm resolving chord", "clean ending"])],
+}
+
+SFX = {
+    "ambience-crowd": (8, "distant large crowd murmur in a vast open plaza at dawn, soft wind, calm"),
+    "sensor-tick": (2, "a single soft high-tech electronic blip with a tiny shimmer, clean and precise"),
+    "room-hum": (8, "low hum of a dark high-tech control room, faint electronic beeps, calm"),
+    "servers": (8, "steady hum of server racks in a data centre with cooling fans, footsteps on a hard floor"),
+    "robot-glide": (5, "a quiet electric robot gliding smoothly across a marble hotel lobby, soft lobby ambience"),
+    "logo-hit": (3, "one deep cinematic impact boom followed by a delicate golden shimmer, long elegant reverb tail"),
+}
