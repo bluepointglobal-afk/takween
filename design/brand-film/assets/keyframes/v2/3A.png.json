@@ -1,0 +1,17 @@
+{
+ "model": "google/nano-banana-pro",
+ "id": "kfcdgf745srmy0d29dsanvj0f0",
+ "input": {
+  "prompt": "Close-up, 85mm lens, over-the-shoulder angle on the same man as in the reference images: identical face, short black beard, about 40, Saudi in a white thobe and white shemagh, seated in a dark operations command centre; his face is lit only by the cool blue-teal light of the monitors in front of him; soft out-of-focus shapes of flow maps on the screens in the foreground. Calm, focused, attentive. Cinematic film still, photographed on an ARRI Alexa Mini with Cooke prime lenses, motivated practical lighting, deep natural shadows, true-to-life colour, real skin texture with pores, realistic hands, subtle natural film grain, not glossy, not CGI, not a render, no text, no readable writing, no logos, no watermark.",
+  "image_input": "<files>",
+  "resolution": "2K",
+  "aspect_ratio": "16:9",
+  "output_format": "png"
+ },
+ "metrics": {
+  "image_output_count": 1,
+  "predict_time": 25.421725193,
+  "resolution_target": "2K",
+  "total_time": 25.441777535
+ }
+}

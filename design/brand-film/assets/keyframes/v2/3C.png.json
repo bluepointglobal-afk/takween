@@ -1,0 +1,17 @@
+{
+ "model": "google/nano-banana-pro",
+ "id": "6jv031a6cnrmr0d29dsv5wd6kg",
+ "input": {
+  "prompt": "Medium two-shot, 35mm lens, in a dark operations command centre lit by screens and small desk lamps: the same man as in the reference images: identical face, short black beard, about 40, Saudi in a white thobe and white shemagh points at a monitor showing a crowd-flow map with one zone highlighted amber; beside him a Saudi authority operator in a white thobe and red-and-white shemagh lifts a handheld radio to speak. Serious, calm teamwork. Cinematic film still, photographed on an ARRI Alexa Mini with Cooke prime lenses, motivated practical lighting, deep natural shadows, true-to-life colour, real skin texture with pores, realistic hands, subtle natural film grain, not glossy, not CGI, not a render, no text, no readable writing, no logos, no watermark.",
+  "image_input": "<files>",
+  "resolution": "2K",
+  "aspect_ratio": "16:9",
+  "output_format": "png"
+ },
+ "metrics": {
+  "image_output_count": 1,
+  "predict_time": 25.972019909,
+  "resolution_target": "2K",
+  "total_time": 26.00911105
+ }
+}

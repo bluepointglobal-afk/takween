@@ -1,0 +1,17 @@
+{
+ "model": "google/nano-banana-pro",
+ "id": "w8eyq5b979rmw0d29dsbz5hzcm",
+ "input": {
+  "prompt": "Medium shot, 50mm lens, over the shoulder of a sleeping boy (out of focus in the foreground, head on a pillow). the same family as in the reference image (the father with a short black beard; the son about 6; the daughter about 8 with a long dark braid; the mother in a black abaya and beige hijab); same faces. The father, now dressed in a white thobe, leans over and gently lays a soft blanket over his son, looking at him tenderly. Warm bedside lamp as key light, cool blue pre-dawn fill from the window, dark room. Only the father and the sleeping son appear. Cinematic film still, photographed on an ARRI Alexa Mini with Cooke prime lenses, motivated practical lighting, deep natural shadows, true-to-life colour, real skin texture with pores, realistic hands, subtle natural film grain, not glossy, not CGI, not a render, no text, no readable writing, no logos, no watermark.",
+  "image_input": "<files>",
+  "resolution": "2K",
+  "aspect_ratio": "16:9",
+  "output_format": "png"
+ },
+ "metrics": {
+  "image_output_count": 1,
+  "predict_time": 28.3039064,
+  "resolution_target": "2K",
+  "total_time": 28.793261185
+ }
+}

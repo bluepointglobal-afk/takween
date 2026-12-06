@@ -1,0 +1,17 @@
+{
+ "model": "google/nano-banana-pro",
+ "id": "3as70pty79rmy0d29dsr1a79nw",
+ "input": {
+  "prompt": "Wide shot, 24mm lens, low angle across an empty white marble courtyard of a holy mosque late at night, marble reflecting floodlights and warm lamps; at the base of a pillar, the same man as in the reference images: identical face, short black beard, about 40, Saudi in a white thobe and white shemagh and a technician in a dark work jacket kneel beside an open grey telecom cabinet, a torch lighting the cabinet interior full of neatly bundled fibre cables. Quiet, dedicated, night work. Cinematic film still, photographed on an ARRI Alexa Mini with Cooke prime lenses, motivated practical lighting, deep natural shadows, true-to-life colour, real skin texture with pores, realistic hands, subtle natural film grain, not glossy, not CGI, not a render, no text, no readable writing, no logos, no watermark.",
+  "image_input": "<files>",
+  "resolution": "2K",
+  "aspect_ratio": "16:9",
+  "output_format": "png"
+ },
+ "metrics": {
+  "image_output_count": 1,
+  "predict_time": 26.155397452,
+  "resolution_target": "2K",
+  "total_time": 26.176299319
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "model": "google/nano-banana-pro",
+ "id": "yx6dgzf9rxrmy0d29drtfzg7jw",
+ "input": {
+  "prompt": "Wide shot, 24mm lens, low angle from the far corner of a dark bedroom before dawn. Almost dark: cool deep-blue pre-dawn light falls through a mashrabiya window; a single small bedside lamp has just been switched on, casting a warm 2700K pool of light. the same man as in the reference images: identical face, short black beard, about 40, Saudi sits up on the edge of the bed in a white undershirt, half-silhouetted, rubbing his eyes. Quiet, intimate, still. Cinematic film still, photographed on an ARRI Alexa Mini with Cooke prime lenses, motivated practical lighting, deep natural shadows, true-to-life colour, real skin texture with pores, realistic hands, subtle natural film grain, not glossy, not CGI, not a render, no text, no readable writing, no logos, no watermark.",
+  "image_input": "<files>",
+  "resolution": "2K",
+  "aspect_ratio": "16:9",
+  "output_format": "png"
+ },
+ "metrics": {
+  "image_output_count": 1,
+  "predict_time": 24.777260199,
+  "resolution_target": "2K",
+  "total_time": 24.815930244
+ }
+}

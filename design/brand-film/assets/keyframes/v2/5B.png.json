@@ -1,0 +1,17 @@
+{
+ "model": "google/nano-banana-pro",
+ "id": "ad9fsg55tsrmt0d29dta8p8sjg",
+ "input": {
+  "prompt": "Medium shot, 35mm lens, from inside a warm family home in the evening: the same family as in the reference image (the father with a short black beard; the son about 6; the daughter about 8 with a long dark braid; the mother in a black abaya and beige hijab); same faces. The front door has just opened and the father, in his white thobe and shemagh, steps in smiling; his son and daughter run into his arms; the mother smiles in the background. Warm tungsten interior light, blue dusk outside the door. Joyful, real. Cinematic film still, photographed on an ARRI Alexa Mini with Cooke prime lenses, motivated practical lighting, deep natural shadows, true-to-life colour, real skin texture with pores, realistic hands, subtle natural film grain, not glossy, not CGI, not a render, no text, no readable writing, no logos, no watermark.",
+  "image_input": "<files>",
+  "resolution": "2K",
+  "aspect_ratio": "16:9",
+  "output_format": "png"
+ },
+ "metrics": {
+  "image_output_count": 1,
+  "predict_time": 23.305879296,
+  "resolution_target": "2K",
+  "total_time": 23.744844435
+ }
+}

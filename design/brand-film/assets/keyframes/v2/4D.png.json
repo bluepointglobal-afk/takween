@@ -1,0 +1,17 @@
+{
+ "model": "google/nano-banana-pro",
+ "id": "rpkfjx9v4drmt0d29dt8vmaxnw",
+ "input": {
+  "prompt": "Wide shot, 24mm lens, a secure national command-and-control hub: a dark room with a large curved video wall of maps and camera feeds (no readable text), rows of consoles with Saudi operators in white thobes and shemaghs; the same man as in the reference images: identical face, short black beard, about 40, Saudi in a white thobe and white shemagh walks in from the side toward the consoles. Cool screen light, desk practicals, deep shadows. Cinematic film still, photographed on an ARRI Alexa Mini with Cooke prime lenses, motivated practical lighting, deep natural shadows, true-to-life colour, real skin texture with pores, realistic hands, subtle natural film grain, not glossy, not CGI, not a render, no text, no readable writing, no logos, no watermark.",
+  "image_input": "<files>",
+  "resolution": "2K",
+  "aspect_ratio": "16:9",
+  "output_format": "png"
+ },
+ "metrics": {
+  "image_output_count": 1,
+  "predict_time": 25.147648053,
+  "resolution_target": "2K",
+  "total_time": 25.172641454
+ }
+}

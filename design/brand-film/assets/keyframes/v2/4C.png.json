@@ -1,0 +1,17 @@
+{
+ "model": "google/nano-banana-pro",
+ "id": "83t2njyrfhrmr0d29dsved9sj8",
+ "input": {
+  "prompt": "Medium shot, 35mm lens, in a real data-centre aisle between grey server racks with small blue and green status lights, overhead cable trays, cool white light: the same man as in the reference images: identical face, short black beard, about 40, Saudi in a white thobe and white shemagh, with a company badge on a lanyard, runs a maintenance check on a rack from an open laptop, focused. Cinematic film still, photographed on an ARRI Alexa Mini with Cooke prime lenses, motivated practical lighting, deep natural shadows, true-to-life colour, real skin texture with pores, realistic hands, subtle natural film grain, not glossy, not CGI, not a render, no text, no readable writing, no logos, no watermark.",
+  "image_input": "<files>",
+  "resolution": "2K",
+  "aspect_ratio": "16:9",
+  "output_format": "png"
+ },
+ "metrics": {
+  "image_output_count": 1,
+  "predict_time": 24.045960722,
+  "resolution_target": "2K",
+  "total_time": 24.065020513
+ }
+}

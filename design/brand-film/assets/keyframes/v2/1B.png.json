@@ -1,0 +1,17 @@
+{
+ "model": "google/nano-banana-pro",
+ "id": "4sqjw37a59rmr0d29drvydfy24",
+ "input": {
+  "prompt": "Extreme close-up, 100mm macro lens at table height, shallow depth of field f/1.4: a brass Arabic dallah pours a thin stream of golden Arabic coffee into a small white finjan on a wooden table; steam rises, glowing in cool blue backlight from a window behind; a few dates on a small plate; behind, completely out of focus, the soft shape of the same man as in the reference images: identical face, short black beard, about 40, Saudi in a white thobe holding the dallah. Pre-dawn, dim, only the window and a warm lamp. Cinematic film still, photographed on an ARRI Alexa Mini with Cooke prime lenses, motivated practical lighting, deep natural shadows, true-to-life colour, real skin texture with pores, realistic hands, subtle natural film grain, not glossy, not CGI, not a render, no text, no readable writing, no logos, no watermark.",
+  "image_input": "<files>",
+  "resolution": "2K",
+  "aspect_ratio": "16:9",
+  "output_format": "png"
+ },
+ "metrics": {
+  "image_output_count": 1,
+  "predict_time": 26.321551208,
+  "resolution_target": "2K",
+  "total_time": 26.344294885
+ }
+}
