@@ -1,17 +1,16 @@
 {
  "model": "google/nano-banana-pro",
- "id": "x1rzeq9y4nrmt0d29dtac3fgjm",
+ "id": "smbrxm1nh9rmr0d29e8905dp1r",
  "input": {
-  "prompt": "Close-up, 85mm lens, shallow depth of field at golden hour: an elderly pilgrim with a white beard, wearing white ihram, eyes gently closed, a serene peaceful smile, in the warm sunset light in the courtyard of a holy mosque; soft sun flare, blurred pilgrims and arches behind. Dignified, respectful. Cinematic film still, photographed on an ARRI Alexa Mini with Cooke prime lenses, motivated practical lighting, deep natural shadows, true-to-life colour, real skin texture with pores, realistic hands, subtle natural film grain, not glossy, not CGI, not a render, no text, no readable writing, no logos, no watermark.",
-  "image_input": "<files>",
+  "prompt": "Close-up, 85mm lens, very shallow depth of field at golden hour: an elderly pilgrim with a white beard, wearing white ihram over one shoulder, eyes gently closed, a serene peaceful smile, warm low sunlight on his face, soft sun flare; behind him only completely out-of-focus warm golden bokeh and soft white shapes of other pilgrims. No buildings, arches, minarets, domes or landmarks visible anywhere. Dignified, respectful. Cinematic film still, ARRI Alexa Mini, real skin texture, subtle film grain, not CGI, no text, no logos, no watermark.",
   "resolution": "2K",
   "aspect_ratio": "16:9",
   "output_format": "png"
  },
  "metrics": {
   "image_output_count": 1,
-  "predict_time": 26.505908389,
+  "predict_time": 22.514581873,
   "resolution_target": "2K",
-  "total_time": 26.519498402
+  "total_time": 22.528313845
  }
 }

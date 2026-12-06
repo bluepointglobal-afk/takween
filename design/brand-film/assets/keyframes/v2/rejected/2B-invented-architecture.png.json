@@ -1,0 +1,17 @@
+{
+ "model": "google/nano-banana-pro",
+ "id": "v587gxz04hrmy0d29dsbr2fnhw",
+ "input": {
+  "prompt": "Low angle, 35mm lens, under a grand marble gate arch of a holy mosque at dawn: a steady stream of pilgrims in white ihram walk through the gate toward and past the camera; above the arch, a small discreet matte-grey sensor is mounted on the marble; warm dawn backlight through the arch, soft rim light on the pilgrims. Respectful, no faces in close-up. Cinematic film still, photographed on an ARRI Alexa Mini with Cooke prime lenses, motivated practical lighting, deep natural shadows, true-to-life colour, real skin texture with pores, realistic hands, subtle natural film grain, not glossy, not CGI, not a render, no text, no readable writing, no logos, no watermark.",
+  "image_input": "<files>",
+  "resolution": "2K",
+  "aspect_ratio": "16:9",
+  "output_format": "png"
+ },
+ "metrics": {
+  "image_output_count": 1,
+  "predict_time": 23.626426027,
+  "resolution_target": "2K",
+  "total_time": 23.640929695
+ }
+}

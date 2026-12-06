@@ -1,8 +1,8 @@
 {
  "model": "google/nano-banana-pro",
- "id": "v587gxz04hrmy0d29dsbr2fnhw",
+ "id": "wxpztnvysdrmw0d29e7sy2cc00",
  "input": {
-  "prompt": "Low angle, 35mm lens, under a grand marble gate arch of a holy mosque at dawn: a steady stream of pilgrims in white ihram walk through the gate toward and past the camera; above the arch, a small discreet matte-grey sensor is mounted on the marble; warm dawn backlight through the arch, soft rim light on the pilgrims. Respectful, no faces in close-up. Cinematic film still, photographed on an ARRI Alexa Mini with Cooke prime lenses, motivated practical lighting, deep natural shadows, true-to-life colour, real skin texture with pores, realistic hands, subtle natural film grain, not glossy, not CGI, not a render, no text, no readable writing, no logos, no watermark.",
+  "prompt": "Medium shot, 85mm lens, very shallow depth of field: in sharp focus in the foreground, a small discreet matte-grey sensor device mounted on a plain smooth white marble wall surface at head height, a tiny soft white status light; behind it, completely out of focus, a dense steady stream of pilgrims in white ihram walking past from left to right, rendered as soft white shapes and bokeh in warm dawn light. No buildings, arches, minarets, domes or landmarks visible anywhere in the frame; the background is only soft out-of-focus light and people. Cinematic film still, photographed on an ARRI Alexa Mini with Cooke prime lenses, motivated natural lighting, deep natural shadows, true-to-life colour, real skin texture, realistic feet and hands, subtle natural film grain, not glossy, not CGI, not a render, no text, no readable writing, no logos, no watermark.",
   "image_input": "<files>",
   "resolution": "2K",
   "aspect_ratio": "16:9",
@@ -10,8 +10,8 @@
  },
  "metrics": {
   "image_output_count": 1,
-  "predict_time": 23.626426027,
+  "predict_time": 25.988440438,
   "resolution_target": "2K",
-  "total_time": 23.640929695
+  "total_time": 26.001874805
  }
 }

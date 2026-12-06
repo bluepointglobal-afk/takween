@@ -1,8 +1,8 @@
 {
  "model": "google/nano-banana-pro",
- "id": "ec9r1w2vw9rmy0d29dw8qfyppr",
+ "id": "y0gbgd4361rmt0d29e7tyq038c",
  "input": {
-  "prompt": "Wide shot, 24mm lens, low angle along a quiet outer marble plaza of a grand mosque late at night: long rows of white marble columns and arches, polished marble reflecting warm lamps and floodlights, a minaret softly lit in the far distance, no crowds. At the base of a column, the same man as in the reference images: identical face, full short black beard, broad face, about 40, Saudi in a white thobe and white shemagh and a technician in a dark work jacket kneel beside an open grey telecom cabinet, a torch lighting its interior full of neatly bundled fibre-optic cables. Quiet, dedicated night work. Cinematic film still, photographed on an ARRI Alexa Mini with Cooke prime lenses, motivated practical lighting, deep natural shadows, true-to-life colour, real skin texture with pores, realistic hands, subtle natural film grain, not glossy, not CGI, not a render, no text, no readable writing, no logos, no watermark.",
+  "prompt": "Wide shot, 24mm lens, low angle in a long clean technical service corridor beneath a large venue at night: plain concrete walls, overhead cable trays full of neatly bundled fibre cables, cool fluorescent light mixed with the warm beam of a torch. the same man as in the reference images: identical face, full short black beard, broad face, about 40, Saudi, in a white thobe and white shemagh, and a technician in a dark work jacket kneel beside an open grey telecom cabinet full of fibre patch panels, checking connections. Quiet, dedicated night work. Cinematic film still, photographed on an ARRI Alexa Mini with Cooke prime lenses, motivated natural lighting, deep natural shadows, true-to-life colour, real skin texture, realistic feet and hands, subtle natural film grain, not glossy, not CGI, not a render, no text, no readable writing, no logos, no watermark.",
   "image_input": "<files>",
   "resolution": "2K",
   "aspect_ratio": "16:9",
@@ -10,8 +10,8 @@
  },
  "metrics": {
   "image_output_count": 1,
-  "predict_time": 30.166015877,
+  "predict_time": 23.641713138,
   "resolution_target": "2K",
-  "total_time": 30.607004951
+  "total_time": 24.081847446
  }
 }

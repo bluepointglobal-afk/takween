@@ -1,8 +1,8 @@
 {
  "model": "google/nano-banana-pro",
- "id": "xyqvpxb5p5rmr0d29dsbc2gdzw",
+ "id": "c0nv43vyc5rmr0d29e7sqpp340",
  "input": {
-  "prompt": "Extreme wide aerial drone shot at first light over the outer courtyards and colonnades of the Masjid al-Haram in Makkah, tall minarets catching the first gold light, lamps still glowing; thousands of pilgrims in white ihram flow through the courtyard toward a great arched gate. No Kaaba in frame. Majestic, calm, respectful. Cinematic film still, photographed on an ARRI Alexa Mini with Cooke prime lenses, motivated practical lighting, deep natural shadows, true-to-life colour, real skin texture with pores, realistic hands, subtle natural film grain, not glossy, not CGI, not a render, no text, no readable writing, no logos, no watermark.",
+  "prompt": "Low ground-level close shot, 50mm lens, shallow depth of field at dawn: the bare feet and simple sandals of many pilgrims walking forward together across smooth, cool white marble, the hems of their plain white unstitched ihram cloth swaying with each step; warm first-light glow skimming the marble from behind, long soft shadows. Calm, unhurried, many people moving as one. No buildings, arches, minarets, domes or landmarks visible anywhere in the frame; the background is only soft out-of-focus light and people. Cinematic film still, photographed on an ARRI Alexa Mini with Cooke prime lenses, motivated natural lighting, deep natural shadows, true-to-life colour, real skin texture, realistic feet and hands, subtle natural film grain, not glossy, not CGI, not a render, no text, no readable writing, no logos, no watermark.",
   "image_input": "<files>",
   "resolution": "2K",
   "aspect_ratio": "16:9",
@@ -10,8 +10,8 @@
  },
  "metrics": {
   "image_output_count": 1,
-  "predict_time": 25.817198793,
+  "predict_time": 23.071315502,
   "resolution_target": "2K",
-  "total_time": 25.83097938
+  "total_time": 23.085636081
  }
 }
