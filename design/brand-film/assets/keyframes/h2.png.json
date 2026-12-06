@@ -1,0 +1,17 @@
+{
+ "model": "google/nano-banana-pro",
+ "id": "grv0gv0brxrmw0d29dabew1b90",
+ "input": {
+  "prompt": "High aerial photograph at blue-hour dawn over a vast stone plaza in a Saudi city framed by sandstone colonnades and palm trees; thousands of small figures, men in white thobes and women in black abayas, walk across it in flowing streams; warm lamp light along the walkways, first light on the horizon. Candid documentary photograph, shot on a full-frame camera with a 35mm lens at f/2, natural available light, realistic everyday environment with lived-in details, true-to-life neutral colours, natural skin texture with pores and fine imperfections, realistic hands with five fingers, not stylised, not CGI, not a render, not over-smoothed, no glow effects, no readable text, no logos, no watermark.",
+  "image_input": "<files>",
+  "resolution": "2K",
+  "aspect_ratio": "16:9",
+  "output_format": "png"
+ },
+ "metrics": {
+  "image_output_count": 1,
+  "predict_time": 24.173365676,
+  "resolution_target": "2K",
+  "total_time": 24.219859822
+ }
+}

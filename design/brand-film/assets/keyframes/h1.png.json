@@ -1,0 +1,17 @@
+{
+ "model": "google/nano-banana-pro",
+ "id": "9qs280gd45rmt0d29dabrbg1xm",
+ "input": {
+  "prompt": "Keep the same family as in the reference image: the father (short black beard, white thobe, white shemagh with black agal), the mother (black abaya, beige hijab), the daughter about 8 (long dark braid, pastel lilac dress) and the son about 6 (small white thobe); same faces. Morning breakfast at their dining table in a real Riyadh home, soft window daylight. A simple table: a plate of dates, a basket of flatbread, small white coffee cups. The father stands holding a brass dallah and is pouring a thin stream of Arabic coffee into the small cup the mother holds out; the daughter and son sit beside her smiling, their hands resting on the table, holding nothing. Medium shot at table height. Candid documentary photograph, shot on a full-frame camera with a 35mm lens at f/2, natural available light, realistic everyday environment with lived-in details, true-to-life neutral colours, natural skin texture with pores and fine imperfections, realistic hands with five fingers, not stylised, not CGI, not a render, not over-smoothed, no glow effects, no readable text, no logos, no watermark.",
+  "image_input": "<files>",
+  "resolution": "2K",
+  "aspect_ratio": "16:9",
+  "output_format": "png"
+ },
+ "metrics": {
+  "image_output_count": 1,
+  "predict_time": 28.590919055,
+  "resolution_target": "2K",
+  "total_time": 28.729852718
+ }
+}

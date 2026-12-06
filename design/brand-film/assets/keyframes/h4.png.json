@@ -1,0 +1,17 @@
+{
+ "model": "google/nano-banana-pro",
+ "id": "v18c5q48nxrmy0d29dabd7g1t0",
+ "input": {
+  "prompt": "The man is the same person as the father in the reference images: identical face, short black beard and smile, white thobe, white shemagh with black agal, plus a simple company ID badge on a lanyard. He sits at his desk in a real operations control room in Riyadh with a row of ordinary monitors showing city maps and charts and a large video wall behind; one hand rests on the mouse, the other on the desk; he looks at the screen, attentive. A colleague in a white thobe sits at the next desk, softly out of focus. Overhead office lighting mixed with screen light. Medium shot from the side. Candid documentary photograph, shot on a full-frame camera with a 35mm lens at f/2, natural available light, realistic everyday environment with lived-in details, true-to-life neutral colours, natural skin texture with pores and fine imperfections, realistic hands with five fingers, not stylised, not CGI, not a render, not over-smoothed, no glow effects, no readable text, no logos, no watermark.",
+  "image_input": "<files>",
+  "resolution": "2K",
+  "aspect_ratio": "16:9",
+  "output_format": "png"
+ },
+ "metrics": {
+  "image_output_count": 1,
+  "predict_time": 25.112450866,
+  "resolution_target": "2K",
+  "total_time": 25.132551278
+ }
+}

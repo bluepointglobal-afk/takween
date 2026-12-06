@@ -1,0 +1,17 @@
+{
+ "model": "google/nano-banana-pro",
+ "id": "k0e499r3wxrmw0d29dav4dv4z4",
+ "input": {
+  "prompt": "Keep the same family as in the reference image: the father (short black beard, white thobe, white shemagh with black agal), the mother (black abaya, beige hijab), the daughter about 8 (long dark braid, pastel lilac dress) and the son about 6 (small white thobe); same faces. They walk together along a bright modern Riyadh Metro platform beside a stopped driverless train with its doors open, about to step on board; the son holds his father's hand, the daughter walks beside her mother; a few other Saudi passengers in the background. Medium wide shot at eye level. No readable signs. Candid documentary photograph, shot on a full-frame camera with a 35mm lens at f/2, natural available light, realistic everyday environment with lived-in details, true-to-life neutral colours, natural skin texture with pores and fine imperfections, realistic hands with five fingers, not stylised, not CGI, not a render, not over-smoothed, no glow effects, no readable text, no logos, no watermark.",
+  "image_input": "<files>",
+  "resolution": "2K",
+  "aspect_ratio": "16:9",
+  "output_format": "png"
+ },
+ "metrics": {
+  "image_output_count": 1,
+  "predict_time": 40.125489939,
+  "resolution_target": "2K",
+  "total_time": 40.217236743
+ }
+}
