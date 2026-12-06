@@ -1,15 +1,15 @@
 {
  "model": "google/nano-banana",
- "id": "1paz3gyt2nrmw0d29cgbnefk88",
+ "id": "eqsxk7ghz1rmw0d29cpa1nmfww",
  "input": {
-  "prompt": "Keep the man exactly as in the character reference sheet: same face, beard, hair and clothes (a Saudi operations engineer in his early 30s, short neat black beard, short dark hair, warm brown skin, calm focused eyes, wearing a charcoal-grey technical jacket over a crisp white collared shirt, a slim black lanyard with a small gold ID card). Only this man appears. Medium close-up, three-quarter profile: he sits in a dark modern command centre, his face lit warm gold by a large curved video wall of abstract glowing crowd-flow heat maps and flowing particle lines (no readable text or numbers). He leans slightly forward, calm and focused. Dark room, gold and teal glow. Photorealistic cinematic film still, shot on ARRI Alexa with anamorphic lens, shallow depth of field, gentle film grain, premium colour grade of deep warm blacks and rich gold highlights with cool blue-teal accents, natural skin texture, no text, no readable writing, no logos, no watermarks, no religious symbols.",
+  "prompt": "The man is the same person as in the reference image: identical face, short black beard and smile, wearing the same white thobe and white shemagh with a black agal, plus a simple company ID badge on a lanyard. Only this man is in focus. He works at his desk in a real operations control room in Riyadh: a row of ordinary flat monitors showing maps and charts, a large wall of screens behind with a city map, two colleagues in white thobes softly out of focus at other desks, overhead office lighting mixed with screen light. Medium shot from the side, he looks at a monitor and points at it, calm and attentive. Candid documentary photograph, shot on a full-frame camera with a 35mm lens, natural available light, realistic everyday environment, true-to-life colours, natural skin texture and pores, slight imperfections, not stylised, not CGI, not a render, no glow effects, no readable text, no logos, no watermark.",
   "image_input": "<files>",
   "aspect_ratio": "16:9",
   "output_format": "png"
  },
  "metrics": {
   "image_output_count": 1,
-  "predict_time": 9.194586307,
-  "total_time": 9.293085458
+  "predict_time": 9.405205964,
+  "total_time": 9.436113625
  }
 }
