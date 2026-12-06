@@ -1,15 +1,15 @@
 {
  "model": "google/nano-banana",
- "id": "9yyvcabkt5rmw0d29cmbfvp2sg",
+ "id": "5v8k88qef5rmw0d29cmtgcycwg",
  "input": {
-  "prompt": "Keep the family exactly as in the reference image: same faces and clothes. In a bright luxurious Riyadh shopping mall with marble floors and gold light, a sleek white autonomous service robot stops in front of the two children and offers two glasses of fresh juice on its tray; the children reach for them, delighted; the parents stand behind them smiling. Low angle, medium shot. Photorealistic cinematic film still, shot on ARRI Alexa with anamorphic lens, shallow depth of field, gentle film grain, premium colour grade of deep warm blacks and rich gold highlights with cool blue-teal accents, natural skin texture, no text, no readable writing, no logos, no watermarks, no religious symbols.",
+  "prompt": "Keep the family exactly as in the reference image: same faces and clothes (father in white thobe and white shemagh, mother in black abaya with beige hijab, daughter about 8 in a pastel lilac dress, son about 6 in a small white thobe). On a bright, spotless modern Riyadh Metro platform with sweeping white architecture and warm gold light, a sleek driverless train has just arrived and its glass doors are opening; the family walks calmly toward it, the son holding his father's hand, the daughter beside her mother; other Saudi passengers move smoothly in the background. No robots. Medium wide shot at eye level. No readable signs or text. Photorealistic cinematic film still, shot on ARRI Alexa with anamorphic lens, shallow depth of field, gentle film grain, premium colour grade of deep warm blacks and rich gold highlights with cool blue-teal accents, natural skin texture, no text, no readable writing, no logos, no watermarks, no religious symbols.",
   "image_input": "<files>",
   "aspect_ratio": "16:9",
   "output_format": "png"
  },
  "metrics": {
   "image_output_count": 1,
-  "predict_time": 9.568992338,
-  "total_time": 9.687695818
+  "predict_time": 8.637278206,
+  "total_time": 8.733836831
  }
 }
