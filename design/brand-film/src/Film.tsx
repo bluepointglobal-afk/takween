@@ -93,24 +93,35 @@ const Grade: React.FC = () => {
   );
 };
 
-// ── the end card: the company's OFFICIAL logo file (never generated) + tagline
+// ── the end card: the OFFICIAL logo (never generated), revealed right-to-left by a light sweep, then the tagline
 const EndCard: React.FC<{ cut: Cut; portrait: boolean }> = ({ cut, portrait }) => {
   const t = useCurrentFrame() / FPS + cut.endCard.at; // absolute film time
   const { at, logoAt, taglineAt } = cut.endCard;
-  const veil = ramp(t, at, at + 1.4);
-  const logo = ramp(t, logoAt, logoAt + 1.3);
+  const veil = ramp(t, at, at + 1.0);
+  const sweep = ramp(t, logoAt, logoAt + 1.6);            // 0 → 1: the reveal edge travels right → left
+  const settle = ramp(t, logoAt + 1.2, logoAt + 2.4);     // glow calms, logo settles
   const tag = ramp(t, taglineAt, taglineAt + 1.2);
-  const out = ramp(t, cut.duration - 0.7, cut.duration, 1, 0);
+  const out = ramp(t, cut.duration - 0.8, cut.duration, 1, 0);
   const w = portrait ? 820 : 760;
+  const edge = (1 - sweep) * 100;                          // % hidden from the left
+  const glow = (1 - settle) * 26 + 6;
   return (
     <AbsoluteFill style={{ opacity: out }}>
       <AbsoluteFill style={{ opacity: veil, backdropFilter: `blur(${veil * 14}px)`,
         background: `radial-gradient(ellipse at 50% 45%, ${BRAND.veil[0]} 0%, ${BRAND.veil[1]} 55%, ${BRAND.veil[2]} 100%)` }} />
       <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", flexDirection: "column", gap: portrait ? 64 : 46 }}>
-        <Img src={staticFile(BRAND.logo)}
-          style={{ width: w, opacity: logo, transform: `translateY(${(1 - logo) * 16}px) scale(${0.97 + 0.03 * logo})`, filter: `blur(${(1 - logo) * 6}px)` }} />
-        <div style={{ fontFamily: BRAND.taglineFont, fontStyle: "italic", fontWeight: 500, fontSize: portrait ? 72 : 64, color: BRAND.taglineColor,
-          letterSpacing: `${0.02 + (1 - tag) * 0.08}em`, opacity: tag, transform: `translateY(${(1 - tag) * 10}px)` }}>
+        <div style={{ position: "relative", width: w }}>
+          <Img src={staticFile(BRAND.logo)}
+            style={{ width: w, display: "block", clipPath: `inset(0 0 0 ${edge}%)`, transform: `scale(${1.05 - 0.05 * settle})`,
+                     filter: `drop-shadow(0 0 ${glow}px rgba(132,194,37,${0.55 - 0.35 * settle}))` }} />
+          {/* the light edge */}
+          <div style={{ position: "absolute", top: "-12%", bottom: "-12%", left: `${edge}%`, width: 6, marginLeft: -3,
+            opacity: sweep > 0 && sweep < 1 ? 1 : 0,
+            background: "linear-gradient(180deg, rgba(255,255,255,0), rgba(220,255,170,0.95), rgba(255,255,255,0))",
+            boxShadow: "0 0 30px 10px rgba(132,194,37,0.55)" }} />
+        </div>
+        <div style={{ fontFamily: BRAND.taglineFont, fontStyle: "italic", fontWeight: 500, fontSize: portrait ? 72 : 60, color: BRAND.taglineColor,
+          letterSpacing: `${0.02 + (1 - tag) * 0.1}em`, opacity: tag, transform: `translateY(${(1 - tag) * 12}px)`, textAlign: "center" }}>
           {BRAND.tagline}
         </div>
       </AbsoluteFill>

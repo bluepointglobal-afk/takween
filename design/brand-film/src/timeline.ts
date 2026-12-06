@@ -50,7 +50,8 @@ export const MASTER: Cut = {
     { src: F("5A"), from: 39.5, to: 43.2, srcStart: 0.1, fade: 0.5, bloom: true, focusX: 0.35 },
     { src: F("5B"), from: 42.9, to: 47.2, srcStart: 0, rate: 0.92, fade: 0.4, focusX: 0.45 },
   ],
-  vo: [0.8, 4.4, 11.0, 14.9, 17.9, 22.8, 27.0, 32.4, 36.2, 39.8, 43.6, 48.4, 49.6].map((at, i) => ({ src: V(i + 1), at, gain: 1.4 })),
+  // English: no spoken "Takween" (line 12) — the logo reveal says it
+  vo: [0.8, 4.4, 11.0, 14.9, 17.9, 22.8, 27.0, 32.4, 36.2, 39.8, 43.6, -1, 49.4].map((at, i) => ({ src: V(i + 1), at, gain: 1.4 })).filter((c) => c.at >= 0),
   sfx: [
     { src: S("dawn-room"), at: 0, dur: 6, gain: 0.35, fadeIn: 1.0, fadeOut: 1.5 },
     { src: S("lamp-click"), at: 1.0, dur: 1, gain: 0.5 },
