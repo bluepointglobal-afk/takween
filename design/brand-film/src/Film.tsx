@@ -14,14 +14,18 @@ const Shot: React.FC<{ c: Clip; portrait: boolean }> = ({ c, portrait }) => {
   const scale = 1 + (c.push ?? 0.015) * ramp(t, 0, len);
   return (
     <AbsoluteFill style={{ opacity }}>
-      <OffthreadVideo
+      {/\.(png|jpe?g)$/.test(c.src) ? (
+        <Img src={staticFile(c.src)} style={{ width: "100%", height: "100%", objectFit: "cover",
+          objectPosition: `${(portrait ? c.focusX ?? 0.5 : 0.5) * 100}% 50%`, transform: `scale(${scale})`,
+          filter: "contrast(1.05) saturate(1.06) brightness(1.01)" }} />
+      ) : <OffthreadVideo
         src={staticFile(c.src)}
         startFrom={Math.round(c.srcStart * FPS)}
         playbackRate={c.rate ?? 1}
         muted
         style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: `${(portrait ? c.focusX ?? 0.5 : 0.5) * 100}% 50%`,
                  transform: `scale(${scale})`, filter: "contrast(1.05) saturate(1.06) brightness(1.01)" }}
-      />
+      />}
     </AbsoluteFill>
   );
 };

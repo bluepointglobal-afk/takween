@@ -41,21 +41,23 @@ KEYFRAMES = {
 }
 
 SHOTS = {
+    # kept: s1 (plaza, Kling, done). s2 (western crowd), s3/s4 (other engineer) rejected → assets/footage/rejected/
     "s1": ("k1", None, "Slow descending drone push forward over the plaza; the crowd keeps flowing steadily; dawn light slowly brightens."),
-    "s2": ("k2", None, "Slow rack focus from the sensor to the crowd behind; the gold LED blinks softly twice; people walk past."),
-    "s3": ("k3", None, "Very slow push-in on the man; the flow lines on the video wall move gently; he narrows his eyes slightly, then a calm small nod."),
-    "s4": ("k4", None, "Steady slow dolly back as the man walks calmly toward camera down the aisle; LEDs flicker gently; reflections slide on the floor."),
-    "s5": ("k5", None, "Low smooth tracking shot alongside the robot gliding forward; the Saudi couple in the background smile and turn their heads to follow it."),
-    "s6": ("k6", None, "Slow arc around the man; city lights twinkle and spread across the skyline; a gentle breeze moves his jacket; a small proud smile."),
+    "b1": ("f1", None, "Gentle slow push-in. The father pours Arabic coffee and smiles; the daughter laughs; the mother passes bread to the son; morning sunlight drifts."),
+    "c1": ("k3", None, "Handheld documentary feel, slight slow push-in. He points at the monitor, then turns and smiles to a colleague off-screen; maps update on the video wall."),
+    "d1": ("k4", None, "Slow steady dolly alongside him as he checks the rack, glances at his laptop and nods with quiet satisfaction; small status lights blink."),
+    "m1": ("f2", None, "Smooth tracking shot: the train doors slide open and the family walks calmly on board, the son holding his father's hand; passengers move smoothly around them."),
+    "e1": ("f3", None, "Slow following crane shot from behind: the children run ahead laughing, the parents walk hand in hand; fountains dance; city lights shimmer on the skyline."),
 }
 
 # Voiceover: one line per beat, brand name and tagline last.
-VO = ["Millions of people. One moment.",
+VO = ["Every morning, a family begins its day.",
+      "A city of millions, moving as one.",
       "Every step, counted.",
       "Every flow, understood — before it becomes a risk.",
       "Powered by infrastructure that never sleeps.",
-      "Machines that serve, so people can simply live.",
-      "Built in the Kingdom. Proven by the world.",
+      "So every journey home is a simple one.",
+      "Built in the Kingdom, for the families who make it thrive.",
       "Tackween.",   # respelled: "Takween" was heard as "Takwin", "Tak-ween" as "Tuck Wayne"; "Tackween" → "Takween"
       "Infrastructure intelligence."]
 VOICE = {"id": "JBFqnCBsd6RMkjVDRZzb", "model": "eleven_multilingual_v2",
@@ -79,6 +81,8 @@ SFX = {
     "sensor-tick": (2, "a single soft high-tech electronic blip with a tiny shimmer, clean and precise"),
     "room-hum": (8, "low hum of a dark high-tech control room, faint electronic beeps, calm"),
     "servers": (8, "steady hum of server racks in a data centre with cooling fans, footsteps on a hard floor"),
-    "robot-glide": (5, "a quiet electric robot gliding smoothly across a marble hotel lobby, soft lobby ambience"),
+    "home-morning": (6, "a warm family breakfast at home in the morning: cups clinking softly, coffee being poured, children giggling, distant birds"),
+    "metro": (6, "a modern metro station: a smooth electric train arriving, soft door chime and doors sliding open, gentle footsteps and murmur"),
+    "boulevard": (8, "a lively evening city boulevard: fountains splashing, children laughing, families chatting, warm and joyful, soft distant traffic"),
     "logo-hit": (3, "one deep cinematic impact boom followed by a delicate golden shimmer, long elegant reverb tail"),
 }
