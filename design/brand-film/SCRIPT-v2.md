@@ -4,24 +4,31 @@
 infrastructure (sensors, fibre, private cloud, command-centre dashboards) that lets the authorities at the Two
 Holy Mosques see the flow of pilgrims in real time and act early. Proven at Paris 2024 and the FIFA World Cup Qatar 2022.
 
-**The human thread:** one Takween engineer, a Saudi father. He leaves home before dawn and comes back to his family
-at the end of the day, knowing millions of pilgrims were kept safe.
+**Purpose (the "why"):** Takween's technology stays invisible. What it gives people is peace of mind: millions can pray,
+gather and travel without worry, and every family gets its people home safely. The film is about that gift, not the hardware.
 
-**Facts used (from takweentechnologies.com):** 40M+ visitors counted · 300+ entrances covered · 30 km of fibre ·
-command-centre dashboard, automated threshold alerts, private cloud · Paris 2024 · Qatar 2022.
+**The human thread:** one Takween engineer, a Saudi father. His unseen work before dawn and through the night is what lets
+other fathers pray without worry, and lets him, too, come home to his own children.
 
-**Not shown:** the Kaaba (only gates, arches and courtyards, at a respectful distance), robots, prices.
+**Facts used (from takweentechnologies.com):** 40M+ visitors · 300+ entrances · Paris 2024 · Qatar 2022 (on-screen only).
+**Not shown:** the Kaaba (gates, arches and courtyards only, at a respectful distance), robots, prices.
 
-| # | Picture | English VO | Saudi dialect VO |
-|---|---|---|---|
-| 1 | Before Fajr at home: the father, dressed in his thobe, quietly puts a blanket over his sleeping son and leaves. | Before dawn, while the city sleeps, his day begins. | قبل الفجر، والناس نايمين… يبدأ يومه. |
-| 2 | Dawn, Makkah: pilgrims in white ihram stream through a gate of the Haram (wide, from behind, respectful). | Millions of pilgrims come to the Two Holy Mosques. | ملايين الحجاج والمعتمرين يجون للحرمين. |
-| 3 | A discreet sensor above the gate; pilgrims walk beneath it, moving. | At every gate, our sensors measure the flow in real time. | وعلى كل باب، حسّاساتنا تقيس الحركة لحظة بلحظة. |
-| 4 | Command centre: on the dashboard one gate turns amber; the father points to it; the authority operator beside him picks up the radio. | So the authorities see every movement, and act before crowds build. | عشان الجهات المختصة تشوف كل شي، وتتصرّف قبل لا يصير زحام. |
-| 5 | Night, empty courtyard: the father and a technician check a sensor and fibre cabinet. | We design it, install it, and run it, day and night. | إحنا نصمّمها، ونركّبها، ونشغّلها… ليل ونهار. |
-| 6 | Data centre: he checks the private-cloud racks. On screen: **40M+ visitors · 300+ entrances · Paris 2024 · Qatar 2022** | On secure infrastructure, operated inside the Kingdom. | على بنية تحتية آمنة، تشتغل داخل المملكة. |
-| 7 | Evening: an elderly pilgrim smiles with his family; then the father comes home and his children run to him. | So every pilgrim can worship in peace, and return home safely. | عشان كل حاج ومعتمر يتعبّد براحة… ويرجع لأهله بالسلامة. |
-| 8 | Green Takween logo, tagline. | Takween. Infrastructure intelligence. | تكوين. ذكاء البنية التحتية. |
+## Narration (purpose-led)
+
+| Shots | English VO | Saudi dialect VO |
+|---|---|---|
+| 1A Fajr, he wakes | Some work is never seen. | فيه شغل… ما ينشاف. |
+| 1B–1C coffee, sleeping son | But it is felt, in the moments that matter. | لكنه ينحسّ… في اللحظات اللي تهمّ. |
+| 2A Haram at dawn | When millions come to pray, they share one wish: | لما يجي الملايين يصلّون، كلهم يتمنّون شي واحد: |
+| 2B pilgrims under the gate | to worship in peace. | يتعبّدون بطمأنينة. |
+| 3A–3B command centre | So we watch over every step, every second, | عشان كذا نتابع كل خطوة… كل ثانية، |
+| 3C operator on the radio | so help is there before it is needed. | عشان المساعدة توصل… قبل لا يحتاجونها. |
+| 4A–4C the service, night, data centre | Day and night, we keep it all running, | ليل ونهار… نخلّي كل شي شغّال، |
+| 5A elderly pilgrim | so a father can pray with a quiet heart, | عشان الأب يصلّي وقلبه مرتاح، |
+| 5B children run to him | and every family comes home safely. | وكل عيلة ترجع لبيتها بالسلامة. |
+| 6 logo | Takween. Infrastructure intelligence, for the moments that matter. | تكوين. ذكاء البنية التحتية… للحظات اللي تهمّ. |
+
+On screen during 4C: **40M+ visitors · 300+ entrances · Paris 2024 · Qatar 2022**
 
 About 45 s. METRAS watermark on every frame. Sound: no sensor tick sounds; each sound effect placed on its action.
 
