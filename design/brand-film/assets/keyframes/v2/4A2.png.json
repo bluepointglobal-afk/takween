@@ -1,8 +1,8 @@
 {
  "model": "google/nano-banana-pro",
- "id": "wa1801y0m5rmw0d29dstfn5r6r",
+ "id": "3ztk7ftw0hrmw0d29dw8x6g6wg",
  "input": {
-  "prompt": "Extreme close-up, 100mm macro lens: a hand clicks a blue fibre-optic connector into the port of a network switch inside a telecom cabinet; the port's tiny status LED glows green; torch light from the side, shallow depth of field, neat fibre bundles soft in the background. Cinematic film still, photographed on an ARRI Alexa Mini with Cooke prime lenses, motivated practical lighting, deep natural shadows, true-to-life colour, real skin texture with pores, realistic hands, subtle natural film grain, not glossy, not CGI, not a render, no text, no readable writing, no logos, no watermark.",
+  "prompt": "Extreme close-up, 100mm macro lens: fingertips click a small LC duplex fibre-optic connector (blue boot, thin yellow fibre-optic patch cable) into an SFP port of a network switch inside a telecom cabinet; the port's tiny status LED glows green; torch light from the side, shallow depth of field, neat yellow and aqua fibre patch cables soft in the background. Cinematic film still, photographed on an ARRI Alexa Mini with Cooke prime lenses, motivated practical lighting, deep natural shadows, true-to-life colour, real skin texture with pores, realistic hands, subtle natural film grain, not glossy, not CGI, not a render, no text, no readable writing, no logos, no watermark.",
   "image_input": "<files>",
   "resolution": "2K",
   "aspect_ratio": "16:9",
@@ -10,8 +10,8 @@
  },
  "metrics": {
   "image_output_count": 1,
-  "predict_time": 25.938008949,
+  "predict_time": 23.003284774,
   "resolution_target": "2K",
-  "total_time": 25.951009909
+  "total_time": 23.022740521
  }
 }
