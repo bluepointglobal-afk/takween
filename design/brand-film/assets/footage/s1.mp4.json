@@ -1,0 +1,17 @@
+{
+ "model": "kwaivgi/kling-v2.5-turbo-pro",
+ "id": "y2pezqahs9rmy0d29cgt15k57w",
+ "input": {
+  "prompt": "Slow descending drone push forward over the plaza; the crowd keeps flowing steadily; dawn light slowly brightens. Photorealistic cinematic footage, natural believable human motion and subtle facial expressions, shallow depth of field, gentle film grain, warm premium colour grade, smooth slow camera. No text, no subtitles, no logos.",
+  "start_image": "<file>",
+  "aspect_ratio": "16:9",
+  "negative_prompt": "text, subtitles, watermark, logo, distorted hands, extra fingers, morphing faces, flicker, cartoon, fast motion, talking",
+  "duration": 5
+ },
+ "metrics": {
+  "model_variant": "pro",
+  "predict_time": 152.288991824,
+  "total_time": 152.419078735,
+  "video_output_duration_seconds": 5
+ }
+}
