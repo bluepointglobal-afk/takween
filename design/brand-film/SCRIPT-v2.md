@@ -24,3 +24,49 @@ command-centre dashboard, automated threshold alerts, private cloud · Paris 202
 | 8 | Green Takween logo, tagline. | Takween. Infrastructure intelligence. | تكوين. ذكاء البنية التحتية. |
 
 About 45 s. METRAS watermark on every frame. Sound: no sensor tick sounds; each sound effect placed on its action.
+
+## Shot list (cinematography)
+
+Shorter shots (3–4 s) give the film rhythm. Light is motivated: it comes from a window, a lamp, a screen or the sun, never "everywhere".
+Shallow depth of field, rack focus between foreground and subject, slow, deliberate camera moves.
+
+### Act 1: Fajr at home (0–10 s), cool blue pre-dawn window light plus one warm 2700 K lamp
+| Shot | Size / lens / angle | Camera | Light | Action | Sound |
+|---|---|---|---|---|---|
+| 1A | Wide, 24 mm, low, from the far corner of a dark bedroom | locked off, very slow push-in | almost dark; blue pre-dawn through a mashrabiya window; he switches on a small bedside lamp | the father wakes and sits up on the edge of the bed, a silhouette in the corner | distant Fajr adhan, very soft; lamp click |
+| 1B | Extreme close-up, 100 mm macro, table height | locked off | backlit by the window, steam glowing | brass dallah pours Arabic coffee into a small finjan; father's hand and face blurred behind | pour, in sync with the image |
+| 1C | Medium, 50 mm, over the son's shoulder | gentle handheld | warm lamp key, blue fill | he lays a blanket over his sleeping son; rack focus from the son (foreground) to the father's face | fabric rustle, door closing |
+
+### Act 2: The Haram at dawn (10–18 s), blue hour turning gold
+| Shot | Size / lens / angle | Camera | Light | Action | Sound |
+|---|---|---|---|---|---|
+| 2A | Extreme wide, drone, high | slow push forward | first light on the minarets, lamps still on | pilgrims in white ihram flow through the colonnades toward a gate (no Kaaba) | soft wind, distant crowd |
+| 2B | Low angle, 35 mm, under a gate arch | slow tilt up to the sensor | dawn backlight | pilgrims stream under the arch with slight motion blur; a small sensor above the gate | footsteps, murmur (no electronic sounds) |
+
+### Act 3: Command centre (18–28 s), dark room lit by the screens
+| Shot | Size / lens / angle | Camera | Light | Action | Sound |
+|---|---|---|---|---|---|
+| 3A | Close-up, 85 mm, over the shoulder | static, then rack focus | cool screen light on his face only | moving flow lines reflected on his face; focus moves from the screen to his eyes | low room tone |
+| 3B | Insert of the dashboard (made as real motion graphics, not AI) | slow push | screen | a gate on the flow map turns amber | soft alert tone |
+| 3C | Medium two-shot, 35 mm | slow lateral dolly | screen key plus practical desk lamps | he points to the screen; the authority operator beside him lifts the radio and speaks | radio click, short line |
+
+### Act 4: The service (28–37 s)
+| Shot | Size / lens / angle | Camera | Light | Action | Sound |
+|---|---|---|---|---|---|
+| 4A | Wide, 24 mm, low, empty marble courtyard at night | slow crane down | sodium and white floodlights, wet-look marble reflections | he and a technician open a cabinet at the base of a pillar | night ambience |
+| 4B | Extreme close-up, 100 mm | locked off | torch light | fingers click a fibre connector; a green status LED lights | click |
+| 4C | Medium, 35 mm, data-centre aisle | slow dolly beside him | cool white with blue rack LEDs | he checks a rack on his laptop; on screen: 40M+ · 300+ · Paris 2024 · Qatar 2022 | server hum |
+
+### Act 5: Return (37–45 s)
+| Shot | Size / lens / angle | Camera | Light | Action | Sound |
+|---|---|---|---|---|---|
+| 5A | Close-up, 85 mm, shallow focus | slow push | golden hour, sun flare | an elderly pilgrim in ihram smiles, eyes closed, at peace | music swells |
+| 5B | Medium, 35 mm, from inside the home | gentle handheld | warm tungsten interior, blue dusk outside | the door opens; his children run into his arms | door, children laughing |
+| 6 | Green Takween logo, tagline | — | — | — | single deep hit |
+
+**Grade:** cool blue at Fajr → gold at dawn → teal in the command centre → sodium at night → warm gold at sunset and home.
+Natural film grain, no artificial warm wash.
+
+## Cost (approximate)
+12 stills on nano-banana-pro 2K ($0.15) = $1.80 · 12 clips of 4 s on Veo 3.1 Fast 720p (≈ $0.40) = $4.80 · dashboard insert made in the edit = $0.
+**≈ $6.60** for this pass (Veo 3.1 at 1080p instead: ≈ $11.40). Stills are shown for approval before any video.
