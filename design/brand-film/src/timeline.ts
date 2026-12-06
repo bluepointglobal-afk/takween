@@ -20,62 +20,70 @@ export type Caption = { text: string; from: number; to: number };
 export type Cut = { duration: number; clips: Clip[]; vo: Cue[]; sfx: Cue[]; music: Cue[]; captions?: Caption[];
                     endCard: { at: number; logoAt: number; taglineAt: number } };
 
-const F = (n: string) => `assets/footage/${n}.mp4`;
-const V = (n: number) => `assets/audio/vo/${String(n).padStart(2, "0")}.mp3`;
-const S = (n: string) => `assets/audio/sfx/${n}.mp3`;
-const MUSIC = "assets/audio/music.mp3";
+const F = (n: string) => `assets/footage/v2/${n}.mp4`;
+const V = (n: number) => `assets/audio/v2/vo-en/${String(n).padStart(2, "0")}.mp3`;
+const S = (n: string) => `assets/audio/v2/sfx/${n}.mp3`;
+const MUSIC = "assets/audio/v2/music.mp3";
 
-export const VO_LEN: Record<string, number> = {
-  [V(1)]: 2.87, [V(2)]: 3.19, [V(3)]: 1.85, [V(4)]: 4.31, [V(5)]: 3.11, [V(6)]: 2.82, [V(7)]: 3.6, [V(8)]: 1.1, [V(9)]: 1.85,
-};
+export const VO_LEN: Record<string, number> = Object.fromEntries(
+  [2.59, 3.3, 3.68, 1.87, 3.97, 3.51, 3.28, 3.61, 3.35, 3.15, 2.97, 0.97, 4.36].map((l, i) => [V(i + 1), l]));
 
-const K = (n: string) => `assets/keyframes/${n}.png`;
-const PROOF = "53M+ VISITORS  ·  PARIS 2024  ·  QATAR 2022  ·  HARAMAIN";
+const PROOF = "40M+ VISITORS  ·  300+ ENTRANCES  ·  PARIS 2024  ·  QATAR 2022";
+const SERVICES = "ICT NETWORKS  ·  CROWD INTELLIGENCE  ·  DATA CENTRE SERVICES  ·  COMMAND & CONTROL";
 
-// A Saudi family's day, and the father's work at Takween keeping the city flowing.
+// v2: purpose-led film. Fajr at home → pilgrims → watching over them → the service → return home → logo
 export const MASTER: Cut = {
-  duration: 42,
+  duration: 54,
   clips: [
-    { src: F("b1"), from: 0, to: 5.6, srcStart: 0, rate: 0.9, focusX: 0.42, push: 0.03 },             // breakfast at home
-    { src: F("s1"), from: 5.2, to: 10.8, srcStart: 0, rate: 0.9, fade: 0.4, focusX: 0.5 },            // the city's plaza
-    { src: K("k2"), from: 10.4, to: 14.8, srcStart: 0, fade: 0.4, focusX: 0.7, push: 0.07 },          // crowd + sensor (still)
-    { src: F("c1"), from: 14.4, to: 20.2, srcStart: 0, rate: 0.87, fade: 0.4, focusX: 0.45 },         // father at the operations room
-    { src: F("d1"), from: 19.8, to: 25.4, srcStart: 0, rate: 0.9, fade: 0.4, focusX: 0.8 },           // father in the data centre
-    { src: F("m1"), from: 25.0, to: 30.6, srcStart: 0, rate: 0.9, fade: 0.4, focusX: 0.55 },          // family on the metro
-    { src: F("e1"), from: 30.2, to: 37.4, srcStart: 0, rate: 0.7, fade: 0.5, bloom: true, focusX: 0.5, push: 0.04 }, // evening boulevard
+    { src: F("1A"), from: 0, to: 4.2, srcStart: 0, rate: 0.95, focusX: 0.4, push: 0.02 },
+    { src: F("1B"), from: 3.9, to: 7.6, srcStart: 0.1, fade: 0.3, focusX: 0.55 },
+    { src: F("1C"), from: 7.3, to: 11.0, srcStart: 0.1, fade: 0.3, focusX: 0.45 },
+    { src: F("2A"), from: 10.7, to: 14.6, srcStart: 0, fade: 0.5, bloom: true, focusX: 0.5 },
+    { src: F("2B"), from: 14.3, to: 18.0, srcStart: 0.1, fade: 0.3, focusX: 0.2 },
+    { src: F("3A"), from: 17.7, to: 21.4, srcStart: 0.1, fade: 0.3, focusX: 0.6 },
+    { src: "dashboard", from: 21.1, to: 23.4, srcStart: 0, fade: 0.2 },
+    { src: F("3C"), from: 23.1, to: 26.9, srcStart: 0, fade: 0.2, focusX: 0.6 },
+    { src: F("4A"), from: 26.6, to: 30.3, srcStart: 0.1, fade: 0.3, focusX: 0.65 },
+    { src: F("4A2"), from: 30.0, to: 32.6, srcStart: 0.6, fade: 0.2, focusX: 0.6 },
+    { src: F("4C"), from: 32.3, to: 36.2, srcStart: 0, fade: 0.3, focusX: 0.45 },
+    { src: F("4D"), from: 35.9, to: 39.8, srcStart: 0, fade: 0.3, focusX: 0.65 },
+    { src: F("5A"), from: 39.5, to: 43.2, srcStart: 0.1, fade: 0.5, bloom: true, focusX: 0.35 },
+    { src: F("5B"), from: 42.9, to: 47.2, srcStart: 0, rate: 0.92, fade: 0.4, focusX: 0.45 },
   ],
-  vo: [0.8, 6.2, 11.4, 15.0, 20.8, 26.2, 31.2, 38.0, 39.2].map((at, i) => ({ src: V(i + 1), at, gain: 1.45 })),
+  vo: [0.8, 4.4, 11.0, 14.9, 17.9, 22.8, 27.0, 32.4, 36.2, 39.8, 43.6, 48.4, 49.6].map((at, i) => ({ src: V(i + 1), at, gain: 1.4 })),
   sfx: [
-    { src: S("home-morning"), at: 0, dur: 5.8, gain: 0.4, fadeIn: 0.6, fadeOut: 0.8 },
-    { src: S("ambience-crowd"), at: 5.2, dur: 9.6, gain: 0.4, fadeIn: 0.6, fadeOut: 1.0 },
-    { src: S("sensor-tick"), at: 11.0, dur: 2, gain: 0.5 },
-    { src: S("sensor-tick"), at: 12.4, dur: 2, gain: 0.4 },
-    { src: S("room-hum"), at: 14.4, dur: 5.8, gain: 0.35, fadeIn: 0.5, fadeOut: 0.8 },
-    { src: S("servers"), at: 19.8, dur: 5.6, gain: 0.35, fadeIn: 0.5, fadeOut: 0.8 },
-    { src: S("metro"), at: 25.0, dur: 5.6, gain: 0.4, fadeIn: 0.4, fadeOut: 0.8 },
-    { src: S("boulevard"), at: 30.2, dur: 7.2, gain: 0.4, fadeIn: 0.6, fadeOut: 1.2 },
-    { src: S("logo-hit"), at: 36.8, dur: 3, gain: 0.6 },
+    { src: S("dawn-room"), at: 0, dur: 6, gain: 0.35, fadeIn: 1.0, fadeOut: 1.5 },
+    { src: S("lamp-click"), at: 1.0, dur: 1, gain: 0.5 },
+    { src: S("coffee-pour"), at: 3.9, dur: 3.7, gain: 0.55, fadeIn: 0.15, fadeOut: 0.4 },
+    { src: S("blanket"), at: 7.6, dur: 3, gain: 0.45, fadeOut: 0.6 },
+    { src: S("marble-steps"), at: 10.7, dur: 7.3, gain: 0.5, fadeIn: 0.5, fadeOut: 0.8 },
+    { src: S("crowd-murmur"), at: 11.5, dur: 6, gain: 0.25, fadeIn: 1, fadeOut: 1 },
+    { src: S("control-room"), at: 17.7, dur: 9.2, gain: 0.3, fadeIn: 0.4, fadeOut: 0.6 },
+    { src: S("radio"), at: 23.6, dur: 3, gain: 0.45 },
+    { src: S("corridor"), at: 26.6, dur: 6, gain: 0.35, fadeIn: 0.4, fadeOut: 0.6 },
+    { src: S("fibre-click"), at: 31.0, dur: 1, gain: 0.6 },
+    { src: S("servers"), at: 32.3, dur: 6, gain: 0.3, fadeIn: 0.4, fadeOut: 0.8 },
+    { src: S("golden"), at: 39.5, dur: 4, gain: 0.35, fadeIn: 0.6, fadeOut: 0.8 },
+    { src: S("door-kids"), at: 42.9, dur: 4.5, gain: 0.45, fadeIn: 0.1, fadeOut: 1 },
+    { src: S("logo-swell"), at: 47.0, dur: 4, gain: 0.5 },
   ],
-  // the score's final hit sits at 35 s; start it at 1.6 s so the hit lands on the reveal (36.6 s)
-  music: [{ src: MUSIC, at: 1.6, dur: 40, gain: 0.55, fadeIn: 0.3, fadeOut: 1.5 }],
-  captions: [{ text: PROOF, from: 33.0, to: 36.8 }],
-  endCard: { at: 36.6, logoAt: 37.2, taglineAt: 39.2 },
+  music: [{ src: MUSIC, at: 0, dur: 52.5, gain: 0.5, fadeIn: 1.0, fadeOut: 2.0 }],
+  captions: [{ text: PROOF, from: 32.6, to: 35.9 }, { text: SERVICES, from: 36.2, to: 39.6 }],
+  endCard: { at: 46.8, logoAt: 47.4, taglineAt: 49.6 },
 };
 
-// 15 s teaser: breakfast → boulevard → reveal
+// 20 s teaser: Fajr → pilgrims → watching → return → logo
 export const TEASER: Cut = {
-  duration: 15,
+  duration: 20,
   clips: [
-    { src: F("b1"), from: 0, to: 5.0, srcStart: 0, rate: 0.9, focusX: 0.42, push: 0.03 },
-    { src: F("e1"), from: 4.6, to: 11.2, srcStart: 0, rate: 0.75, fade: 0.5, bloom: true, focusX: 0.5, push: 0.04 },
+    { src: F("1B"), from: 0, to: 3.6, srcStart: 0.2 },
+    { src: F("2A"), from: 3.3, to: 7.0, srcStart: 0, fade: 0.4, bloom: true },
+    { src: F("3C"), from: 6.7, to: 10.3, srcStart: 0, fade: 0.3, focusX: 0.6 },
+    { src: F("5B"), from: 10.0, to: 14.2, srcStart: 0, fade: 0.4, focusX: 0.45 },
   ],
-  vo: [{ src: V(1), at: 0.6, gain: 1.45 }, { src: V(7), at: 5.6, gain: 1.45 }, { src: V(8), at: 11.6, gain: 1.45 }, { src: V(9), at: 12.8, gain: 1.45 }],
-  sfx: [{ src: S("home-morning"), at: 0, dur: 5, gain: 0.4, fadeOut: 0.6 }, { src: S("boulevard"), at: 4.6, dur: 6.6, gain: 0.4, fadeIn: 0.5, fadeOut: 1 },
-        { src: S("logo-hit"), at: 10.8, dur: 3, gain: 0.6 }],
-  music: [
-    { src: MUSIC, at: 0, srcStart: 23.0, dur: 11.0, gain: 0.55, fadeIn: 0.3, fadeOut: 0.6 },
-    { src: MUSIC, at: 10.6, srcStart: 35.0, dur: 4.4, gain: 0.55, fadeIn: 0.1, fadeOut: 1.2 },
-  ],
-  captions: [{ text: PROOF, from: 8.0, to: 10.8 }],
-  endCard: { at: 10.4, logoAt: 11.0, taglineAt: 12.6 },
+  vo: [{ src: V(3), at: 3.5, gain: 1.4 }, { src: V(11), at: 10.6, gain: 1.4 }, { src: V(12), at: 15.0, gain: 1.4 }, { src: V(13), at: 16.0, gain: 1.4 }],
+  sfx: [{ src: S("coffee-pour"), at: 0, dur: 3.6, gain: 0.5, fadeOut: 0.4 }, { src: S("logo-swell"), at: 14.0, dur: 4, gain: 0.5 }],
+  music: [{ src: MUSIC, at: 0, srcStart: 30.0, dur: 20, gain: 0.5, fadeIn: 0.5, fadeOut: 1.5 }],
+  captions: [],
+  endCard: { at: 13.8, logoAt: 14.4, taglineAt: 16.0 },
 };

@@ -1,0 +1,20 @@
+{
+ "model": "google/veo-3.1-fast",
+ "id": "v9t1phd23drmt0d29eab6sw5wg",
+ "input": {
+  "prompt": "Locked-off camera. The sensor stays perfectly still and sharp; behind it, the out-of-focus pilgrims in white keep walking steadily from left to right. Realistic natural motion and physics, every object stays as it is, nothing appears or disappears, hands keep holding the same objects. Cinematic, smooth, slow camera. Keep the lighting exactly as in the image.",
+  "image": "<file>",
+  "duration": 4,
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "generate_audio": false,
+  "negative_prompt": "objects appearing, objects disappearing, extra people appearing, morphing faces, distorted hands, extra fingers, text, subtitles, logos, watermark, flicker, fast motion, cartoon, buildings appearing, arches, minarets"
+ },
+ "metrics": {
+  "model_variant": "without_audio",
+  "predict_time": 48.064499085,
+  "total_time": 48.432552206,
+  "video_output_count": 1,
+  "video_output_duration_seconds": 4
+ }
+}

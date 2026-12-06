@@ -1,0 +1,20 @@
+{
+ "model": "google/veo-3.1-fast",
+ "id": "3p7jkwdm85rmw0d29ecbbeqe7w",
+ "input": {
+  "prompt": "Slow lateral dolly. He keeps pointing at the amber zone on the screen; the operator beside him speaks briefly into the radio and nods. Realistic natural motion and physics, every object stays as it is, nothing appears or disappears, hands keep holding the same objects. Cinematic, smooth, slow camera. Keep the lighting exactly as in the image.",
+  "image": "<file>",
+  "duration": 4,
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "generate_audio": false,
+  "negative_prompt": "objects appearing, objects disappearing, extra people appearing, morphing faces, distorted hands, extra fingers, text, subtitles, logos, watermark, flicker, fast motion, cartoon, buildings appearing, arches, minarets"
+ },
+ "metrics": {
+  "model_variant": "without_audio",
+  "predict_time": 39.586487092,
+  "total_time": 40.092439094,
+  "video_output_count": 1,
+  "video_output_duration_seconds": 4
+ }
+}

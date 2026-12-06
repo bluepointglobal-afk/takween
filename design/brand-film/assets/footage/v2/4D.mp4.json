@@ -1,0 +1,20 @@
+{
+ "model": "google/veo-3.1-fast",
+ "id": "395q5f7hjnrmt0d29ebaw7y8p4",
+ "input": {
+  "prompt": "Slow push-in. He walks calmly toward the consoles; the operators keep working at their screens; the video wall glows. Realistic natural motion and physics, every object stays as it is, nothing appears or disappears, hands keep holding the same objects. Cinematic, smooth, slow camera. Keep the lighting exactly as in the image.",
+  "image": "<file>",
+  "duration": 4,
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "generate_audio": false,
+  "negative_prompt": "objects appearing, objects disappearing, extra people appearing, morphing faces, distorted hands, extra fingers, text, subtitles, logos, watermark, flicker, fast motion, cartoon, buildings appearing, arches, minarets"
+ },
+ "metrics": {
+  "model_variant": "without_audio",
+  "predict_time": 41.716192212,
+  "total_time": 45.069904029,
+  "video_output_count": 1,
+  "video_output_duration_seconds": 4
+ }
+}

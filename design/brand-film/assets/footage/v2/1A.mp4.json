@@ -1,0 +1,20 @@
+{
+ "model": "google/veo-3.1-fast",
+ "id": "vfjwpfanvsrmr0d29e9vy9400g",
+ "input": {
+  "prompt": "Locked-off camera with a very slow push-in. He switches on the bedside lamp; the warm light grows on his face; he takes a slow breath and sits still. Realistic natural motion and physics, every object stays as it is, nothing appears or disappears, hands keep holding the same objects. Cinematic, smooth, slow camera. Keep the lighting exactly as in the image.",
+  "image": "<file>",
+  "duration": 4,
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "generate_audio": false,
+  "negative_prompt": "objects appearing, objects disappearing, extra people appearing, morphing faces, distorted hands, extra fingers, text, subtitles, logos, watermark, flicker, fast motion, cartoon, buildings appearing, arches, minarets"
+ },
+ "metrics": {
+  "model_variant": "without_audio",
+  "predict_time": 36.641743742,
+  "total_time": 37.078420859,
+  "video_output_count": 1,
+  "video_output_duration_seconds": 4
+ }
+}

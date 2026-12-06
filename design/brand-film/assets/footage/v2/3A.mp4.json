@@ -1,0 +1,20 @@
+{
+ "model": "google/veo-3.1-fast",
+ "id": "6zxb5jndv1rmt0d29eaaex2c38",
+ "input": {
+  "prompt": "Static close-up. The light from the screens flickers softly on his face; his eyes move slowly as he reads the screen; he stays calm and focused. Realistic natural motion and physics, every object stays as it is, nothing appears or disappears, hands keep holding the same objects. Cinematic, smooth, slow camera. Keep the lighting exactly as in the image.",
+  "image": "<file>",
+  "duration": 4,
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "generate_audio": false,
+  "negative_prompt": "objects appearing, objects disappearing, extra people appearing, morphing faces, distorted hands, extra fingers, text, subtitles, logos, watermark, flicker, fast motion, cartoon, buildings appearing, arches, minarets"
+ },
+ "metrics": {
+  "model_variant": "without_audio",
+  "predict_time": 35.540438144,
+  "total_time": 35.801524404,
+  "video_output_count": 1,
+  "video_output_duration_seconds": 4
+ }
+}

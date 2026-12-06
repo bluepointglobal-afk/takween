@@ -14,18 +14,59 @@ const Shot: React.FC<{ c: Clip; portrait: boolean }> = ({ c, portrait }) => {
   const scale = 1 + (c.push ?? 0.015) * ramp(t, 0, len);
   return (
     <AbsoluteFill style={{ opacity }}>
-      {/\.(png|jpe?g)$/.test(c.src) ? (
+      {c.src === "dashboard" ? <Dashboard /> : /\.(png|jpe?g)$/.test(c.src) ? (
         <Img src={staticFile(c.src)} style={{ width: "100%", height: "100%", objectFit: "cover",
           objectPosition: `${(portrait ? c.focusX ?? 0.5 : 0.5) * 100}% 50%`, transform: `scale(${scale})`,
-          filter: "contrast(1.05) saturate(1.06) brightness(1.01)" }} />
+          filter: "contrast(1.03) saturate(1.0)" }} />
       ) : <OffthreadVideo
         src={staticFile(c.src)}
         startFrom={Math.round(c.srcStart * FPS)}
         playbackRate={c.rate ?? 1}
         muted
         style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: `${(portrait ? c.focusX ?? 0.5 : 0.5) * 100}% 50%`,
-                 transform: `scale(${scale})`, filter: "contrast(1.05) saturate(1.06) brightness(1.01)" }}
+                 transform: `scale(${scale})`, filter: "contrast(1.03) saturate(1.0)" }}
       />}
+    </AbsoluteFill>
+  );
+};
+
+// 3B: the crowd-flow dashboard, drawn for real (no AI text): dots stream along routes to the gates, one gate turns amber
+const Dashboard: React.FC = () => {
+  const t = useCurrentFrame() / FPS;
+  const R: number[][] = [
+    [-50, 820, 400, 700, 700, 640, 960, 560], [1970, 860, 1500, 760, 1200, 640, 960, 560], [960, 1130, 940, 900, 980, 700, 960, 560],
+    [-50, 260, 400, 330, 700, 430, 960, 560], [1970, 220, 1500, 330, 1250, 450, 960, 560],
+  ];
+  const bez = (c: number[], u: number) => {
+    const m = 1 - u, a = m * m * m, b = 3 * m * m * u, d = 3 * m * u * u, e = u * u * u;
+    return [a * c[0] + b * c[2] + d * c[4] + e * c[6], a * c[1] + b * c[3] + d * c[5] + e * c[7]];
+  };
+  const routes = [
+    "M -50 820 C 400 700, 700 640, 960 560", "M 1970 860 C 1500 760, 1200 640, 960 560", "M 960 1130 C 940 900, 980 700, 960 560",
+    "M -50 260 C 400 330, 700 430, 960 560", "M 1970 220 C 1500 330, 1250 450, 960 560",
+  ];
+  const gates = [[520, 720], [1400, 730], [955, 860], [470, 360], [1450, 350]];
+  const amber = ramp(t, 0.7, 1.2);
+  const pulse = 0.5 + 0.5 * Math.sin(t * 7);
+  const push = 1 + 0.04 * ramp(t, 0, 2.4);
+  return (
+    <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 50%, #0b1f2a 0%, #050d12 80%)", transform: `scale(${push})` }}>
+      <svg viewBox="0 0 1920 1080" width="100%" height="100%">
+        {Array.from({ length: 25 }).map((_, i) => <line key={`v${i}`} x1={i * 80} y1={0} x2={i * 80} y2={1080} stroke="#0f2b38" strokeWidth={1} />)}
+        {Array.from({ length: 14 }).map((_, i) => <line key={`h${i}`} x1={0} y1={i * 80} x2={1920} y2={i * 80} stroke="#0f2b38" strokeWidth={1} />)}
+        {routes.map((d, i) => <path key={i} id={`r${i}`} d={d} fill="none" stroke="#1d5466" strokeWidth={10} strokeLinecap="round" opacity={0.7} />)}
+        {R.map((r, i) => Array.from({ length: 14 }).map((_, j) => {
+          const u = (j / 14 + t * (i === 2 ? 0.16 : 0.22)) % 1;
+          const [x, y] = bez(r, u);
+          return <circle key={`${i}-${j}`} cx={x} cy={y} r={i === 2 ? 7 : 5}
+            fill={i === 2 ? `rgba(245,${Math.round(200 - 60 * amber)},${Math.round(180 - 150 * amber)},0.95)` : "#5fd3e6"} />;
+        }))}
+        <circle cx={960} cy={560} r={46} fill="#0b2a36" stroke="#5fd3e6" strokeWidth={3} />
+        {gates.map(([x, y], i) => i === 2
+          ? <g key={i}><circle cx={x} cy={y} r={34 + 26 * amber * pulse} fill="none" stroke="#F2A93B" strokeWidth={4} opacity={amber * (1 - 0.6 * pulse)} />
+              <circle cx={x} cy={y} r={26} fill={amber > 0.5 ? "#F2A93B" : "#1d5466"} stroke="#F2A93B" strokeWidth={3} opacity={0.4 + 0.6 * amber} /></g>
+          : <circle key={i} cx={x} cy={y} r={22} fill="#0b2a36" stroke="#5fd3e6" strokeWidth={3} />)}
+      </svg>
     </AbsoluteFill>
   );
 };
@@ -43,7 +84,6 @@ const Grade: React.FC = () => {
   const f = useCurrentFrame();
   return (
     <AbsoluteFill style={{ pointerEvents: "none" }}>
-      <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(255,190,120,0.06), rgba(40,60,120,0.06))", mixBlendMode: "soft-light" }} />
       <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 50%, rgba(0,0,0,0) 55%, rgba(10,8,20,0.42) 100%)" }} />
       <svg width="100%" height="100%" style={{ position: "absolute", opacity: 0.07, mixBlendMode: "overlay" }}>
         <filter id="g"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed={f % 12} stitchTiles="stitch" /></filter>
@@ -84,8 +124,8 @@ const Caption: React.FC<{ text: string; len: number; portrait: boolean }> = ({ t
   const a = Math.min(ramp(t, 0, 0.6), ramp(t, len - 0.6, len, 1, 0));
   return (
     <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "center", paddingBottom: portrait ? 360 : 110 }}>
-      <div style={{ fontFamily: "Jost", fontWeight: 500, fontSize: portrait ? 30 : 30, letterSpacing: `${0.28 - 0.06 * a}em`,
-        color: "#E5B94E", opacity: a, textAlign: "center", maxWidth: portrait ? 900 : 1600, lineHeight: 1.6,
+      <div style={{ fontFamily: "Jost", fontWeight: 500, fontSize: portrait ? 28 : 26, letterSpacing: `${0.2 - 0.04 * a}em`,
+        color: "#E5B94E", opacity: a, textAlign: "center", maxWidth: portrait ? 900 : 1820, lineHeight: 1.6,
         textShadow: "0 2px 18px rgba(0,0,0,0.7)" }}>{text}</div>
     </AbsoluteFill>
   );

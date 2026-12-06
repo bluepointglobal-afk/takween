@@ -1,0 +1,20 @@
+{
+ "model": "google/veo-3.1-fast",
+ "id": "nbmv4zjy1xrmy0d29e9vrxgw5g",
+ "input": {
+  "prompt": "Locked-off macro shot. The coffee keeps pouring in a thin steady stream into the cup; steam rises and curls slowly; his hand stays still holding the cup. Realistic natural motion and physics, every object stays as it is, nothing appears or disappears, hands keep holding the same objects. Cinematic, smooth, slow camera. Keep the lighting exactly as in the image.",
+  "image": "<file>",
+  "duration": 4,
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "generate_audio": false,
+  "negative_prompt": "objects appearing, objects disappearing, extra people appearing, morphing faces, distorted hands, extra fingers, text, subtitles, logos, watermark, flicker, fast motion, cartoon, buildings appearing, arches, minarets"
+ },
+ "metrics": {
+  "model_variant": "without_audio",
+  "predict_time": 35.491370368,
+  "total_time": 35.904535446,
+  "video_output_count": 1,
+  "video_output_duration_seconds": 4
+ }
+}

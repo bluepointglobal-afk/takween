@@ -1,0 +1,20 @@
+{
+ "model": "google/veo-3.1-fast",
+ "id": "nyxx0deamnrmw0d29ebs9x27hg",
+ "input": {
+  "prompt": "Gentle handheld shot. The children hug their father tightly; he wraps his arms around them and laughs; the mother smiles. Realistic natural motion and physics, every object stays as it is, nothing appears or disappears, hands keep holding the same objects. Cinematic, smooth, slow camera. Keep the lighting exactly as in the image.",
+  "image": "<file>",
+  "duration": 4,
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "generate_audio": false,
+  "negative_prompt": "objects appearing, objects disappearing, extra people appearing, morphing faces, distorted hands, extra fingers, text, subtitles, logos, watermark, flicker, fast motion, cartoon, buildings appearing, arches, minarets"
+ },
+ "metrics": {
+  "model_variant": "without_audio",
+  "predict_time": 39.986541964,
+  "total_time": 40.285865357,
+  "video_output_count": 1,
+  "video_output_duration_seconds": 4
+ }
+}
