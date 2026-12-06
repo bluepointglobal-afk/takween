@@ -1,0 +1,14 @@
+{
+ "model": "google/nano-banana",
+ "id": "as2xzt28c9rmr0d29cmb1bbs8w",
+ "input": {
+  "prompt": "Warm morning in a bright modern Riyadh family home: a Saudi family: the father, about 40, short black beard, in a white thobe and white shemagh; the mother, about 36, in an elegant black abaya with a soft beige hijab; their daughter, about 8, long dark hair in a braid, in a pastel lilac dress; their son, about 6, in a small white thobe, at a breakfast table with dates, an Arabic coffee dallah, small cups, fresh bread and laban; golden sunlight through tall windows with mashrabiya patterns; the daughter laughs, the father pours coffee, the mother smiles at the son. Medium wide shot, natural, joyful, real. Photorealistic cinematic film still, shot on ARRI Alexa with anamorphic lens, shallow depth of field, gentle film grain, premium colour grade of deep warm blacks and rich gold highlights with cool blue-teal accents, natural skin texture, no text, no readable writing, no logos, no watermarks, no religious symbols.",
+  "aspect_ratio": "16:9",
+  "output_format": "png"
+ },
+ "metrics": {
+  "image_output_count": 1,
+  "predict_time": 7.120645456,
+  "total_time": 7.134247602
+ }
+}

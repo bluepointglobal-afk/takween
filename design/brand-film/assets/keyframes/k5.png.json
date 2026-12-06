@@ -1,15 +1,14 @@
 {
  "model": "google/nano-banana",
- "id": "etbbwnr41xrmy0d29cgsf0awtr",
+ "id": "fpmsr0132drmt0d29cjrg66qg8",
  "input": {
-  "prompt": "Low-angle tracking shot in a luxurious modern Riyadh hotel lobby with warm marble, brass details and soft gold light: a sleek white autonomous service robot with a small tray gliding across the floor; in the soft background an elegantly dressed guest smiles as it passes. Premium hospitality, calm, futuristic. Photorealistic cinematic film still, shot on ARRI Alexa with anamorphic lens, shallow depth of field, gentle film grain, premium colour grade of deep warm blacks and rich gold highlights with cool blue-teal accents, natural skin texture, no text, no readable writing, no logos, no watermarks, no religious symbols.",
-  "image_input": "<files>",
+  "prompt": "Low-angle tracking shot in a luxurious modern Riyadh hotel lobby with warm marble, brass details and soft gold light: a sleek white autonomous service robot with a small tray gliding across the floor; in the soft background a Saudi couple, the man in a white thobe and red-and-white shemagh and the woman in an elegant black abaya with a black hijab, smile as it passes. Premium hospitality, calm, futuristic. Photorealistic cinematic film still, shot on ARRI Alexa with anamorphic lens, shallow depth of field, gentle film grain, premium colour grade of deep warm blacks and rich gold highlights with cool blue-teal accents, natural skin texture, no text, no readable writing, no logos, no watermarks, no religious symbols.",
   "aspect_ratio": "16:9",
   "output_format": "png"
  },
  "metrics": {
   "image_output_count": 1,
-  "predict_time": 7.4077700029999995,
-  "total_time": 7.420903806
+  "predict_time": 7.472626504,
+  "total_time": 7.485560738
  }
 }

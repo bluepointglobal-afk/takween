@@ -1,6 +1,9 @@
 """Takween — "The Invisible Layer" (40 s). See ../SCRIPT.md for the approved beat table.
    Budget cap: $3 on Replicate (1 ref + 6 keyframes on nano-banana-pro, 6 × 5 s on seedance-1-lite 720p)."""
 
+SAUDI = ("Saudi people in traditional dress: men in white thobes with white or red-and-white checked shemaghs, "
+         "women in elegant black abayas with black hijabs")
+
 LOOK = ("Photorealistic cinematic film still, shot on ARRI Alexa with anamorphic lens, shallow depth of field, gentle film grain, "
         "premium colour grade of deep warm blacks and rich gold highlights with cool blue-teal accents, natural skin texture, "
         "no text, no readable writing, no logos, no watermarks, no religious symbols.")
@@ -19,10 +22,10 @@ KEEP = f"Keep the man exactly as in the character reference sheet: same face, be
 
 KEYFRAMES = {
     "k1": ([], "High aerial view at blue-hour dawn over a vast modern stone plaza in a Saudi city, framed by elegant sandstone colonnades and "
-               "palm trees; thousands of tiny people in white and colourful clothing flow across it like a river, warm golden lamp light "
+               "palm trees; thousands of tiny " + SAUDI + " flow across it like a river, warm golden lamp light "
                "glowing along the walkways, first light on the horizon. Epic, calm, majestic. " + LOOK),
     "k2": ([], "Extreme macro close-up: a small sleek matte-black sensor device mounted on a warm sandstone pillar, one tiny glowing gold LED; "
-               "behind it, completely out of focus, a dense crowd of people walking in soft golden dawn light, bokeh. " + LOOK),
+               "behind it, completely out of focus, a dense crowd of " + SAUDI + " walking across a Saudi plaza in soft golden dawn light, bokeh. " + LOOK),
     "k3": (["characters"], KEEP + "Only this man appears. Medium close-up, three-quarter profile: he sits in a dark modern command centre, his "
                "face lit warm gold by a large curved video wall of abstract glowing crowd-flow heat maps and flowing particle lines (no "
                "readable text or numbers). He leans slightly forward, calm and focused. Dark room, gold and teal glow. " + LOOK),
@@ -30,8 +33,8 @@ KEYFRAMES = {
                "server racks with tiny blue LEDs on both sides, a thin warm gold light strip along the ceiling, polished floor reflections; "
                "the man walks away from camera down the centre of the aisle. " + LOOK),
     "k5": ([], "Low-angle tracking shot in a luxurious modern Riyadh hotel lobby with warm marble, brass details and soft gold light: a sleek "
-               "white autonomous service robot with a small tray gliding across the floor; in the soft background an elegantly dressed "
-               "guest smiles as it passes. Premium hospitality, calm, futuristic. " + LOOK),
+               "white autonomous service robot with a small tray gliding across the floor; in the soft background a Saudi couple, the man in a white thobe and red-and-white "
+               "shemagh and the woman in an elegant black abaya with a black hijab, smile as it passes. Premium hospitality, calm, futuristic. " + LOOK),
     "k6": (["characters"], KEEP + "Only this man appears. Dusk, wide shot: he stands on a high modern rooftop terrace with a glass railing, "
                "seen in three-quarter profile, looking out over the Riyadh skyline with illuminated modern skyscrapers and city lights "
                "glowing gold below, deep blue sky with the last orange glow on the horizon. A small proud smile. " + LOOK),
@@ -42,7 +45,7 @@ SHOTS = {
     "s2": ("k2", None, "Slow rack focus from the sensor to the crowd behind; the gold LED blinks softly twice; people walk past."),
     "s3": ("k3", None, "Very slow push-in on the man; the flow lines on the video wall move gently; he narrows his eyes slightly, then a calm small nod."),
     "s4": ("k4", None, "Steady slow dolly back as the man walks calmly toward camera down the aisle; LEDs flicker gently; reflections slide on the floor."),
-    "s5": ("k5", None, "Low smooth tracking shot alongside the robot gliding forward; the guest in the background smiles and turns her head to follow it."),
+    "s5": ("k5", None, "Low smooth tracking shot alongside the robot gliding forward; the Saudi couple in the background smile and turn their heads to follow it."),
     "s6": ("k6", None, "Slow arc around the man; city lights twinkle and spread across the skyline; a gentle breeze moves his jacket; a small proud smile."),
 }
 

@@ -1,0 +1,13 @@
+{
+ "model": "kwaivgi/kling-v2.5-turbo-pro",
+ "id": "ysgfqkygj5rmr0d29chv3e9xqm",
+ "input": {
+  "prompt": "Very slow push-in on the man; the flow lines on the video wall move gently; he narrows his eyes slightly, then a calm small nod. Photorealistic cinematic footage, natural believable human motion and subtle facial expressions, shallow depth of field, gentle film grain, warm premium colour grade, smooth slow camera. No text, no subtitles, no logos."
+ },
+ "metrics": {
+  "model_variant": "pro",
+  "predict_time": 259.149850528,
+  "total_time": 259.238041339,
+  "video_output_duration_seconds": 5
+ }
+}

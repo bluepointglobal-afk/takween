@@ -1,0 +1,13 @@
+{
+ "model": "kwaivgi/kling-v2.5-turbo-pro",
+ "id": "pqrrjwyka5rmw0d29cht337thr",
+ "input": {
+  "prompt": "Steady slow dolly back as the man walks calmly toward camera down the aisle; LEDs flicker gently; reflections slide on the floor. Photorealistic cinematic footage, natural believable human motion and subtle facial expressions, shallow depth of field, gentle film grain, warm premium colour grade, smooth slow camera. No text, no subtitles, no logos."
+ },
+ "metrics": {
+  "model_variant": "pro",
+  "predict_time": 258.42753775,
+  "total_time": 258.489174955,
+  "video_output_duration_seconds": 5
+ }
+}
