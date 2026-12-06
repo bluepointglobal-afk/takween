@@ -17,16 +17,19 @@ export type Clip = {
 };
 export type Cue = { src: string; at: number; gain: number; dur?: number; srcStart?: number; fadeIn?: number; fadeOut?: number };
 export type Caption = { text: string; from: number; to: number };
-export type Cut = { duration: number; clips: Clip[]; vo: Cue[]; sfx: Cue[]; music: Cue[]; captions?: Caption[];
+export type Cut = { lang?: "en" | "ar"; tagline?: string; duration: number; clips: Clip[]; vo: Cue[]; sfx: Cue[]; music: Cue[]; captions?: Caption[];
                     endCard: { at: number; logoAt: number; taglineAt: number } };
 
 const F = (n: string) => `assets/footage/v2/${n}.mp4`;
-const V = (n: number) => `assets/audio/v2/vo-en/${String(n).padStart(2, "0")}.mp3`;
+const V = (n: number) => `assets/audio/v2/vo-en-grant/${String(n).padStart(2, "0")}.mp3`;   // Grant (deep British)
+const VA = (n: number) => `assets/audio/v2/vo-ar-majed/${String(n).padStart(2, "0")}.mp3`;  // Majed (Saudi dialect)
 const S = (n: string) => `assets/audio/v2/sfx/${n}.mp3`;
 const MUSIC = "assets/audio/v2/music.mp3";
 
-export const VO_LEN: Record<string, number> = Object.fromEntries(
-  [2.59, 3.3, 3.68, 1.87, 3.97, 3.51, 3.28, 3.61, 3.35, 3.15, 2.97, 0.97, 4.36].map((l, i) => [V(i + 1), l]));
+const len = (f: (n: number) => string, l: number[]) => l.map((x, i) => [f(i + 1), x] as const);
+export const VO_LEN: Record<string, number> = Object.fromEntries([
+  ...len(V, [1.71, 2.65, 2.91, 1.53, 3.03, 2.15, 2.69, 2.55, 2.91, 2.43, 2.21, 3.09]),
+  ...len(VA, [1.93, 2.59, 3.69, 1.49, 3.09, 2.89, 2.11, 2.73, 2.39, 2.29, 2.13, 0.77, 2.93])]);
 
 const PROOF = "40M+ VISITORS  ·  300+ ENTRANCES  ·  PARIS 2024  ·  QATAR 2022";
 const SERVICES = "ICT NETWORKS  ·  CROWD INTELLIGENCE  ·  DATA CENTRE SERVICES  ·  COMMAND & CONTROL";
@@ -50,8 +53,8 @@ export const MASTER: Cut = {
     { src: F("5A"), from: 39.5, to: 43.2, srcStart: 0.1, fade: 0.5, bloom: true, focusX: 0.35 },
     { src: F("5B"), from: 42.9, to: 47.2, srcStart: 0, rate: 0.92, fade: 0.4, focusX: 0.45 },
   ],
-  // English: no spoken "Takween" (line 12) — the logo reveal says it
-  vo: [0.8, 4.4, 11.0, 14.9, 17.9, 22.8, 27.0, 32.4, 36.2, 39.8, 43.6, -1, 49.4].map((at, i) => ({ src: V(i + 1), at, gain: 1.4 })).filter((c) => c.at >= 0),
+  // English: no spoken "Takween" — the logo reveal says it; the last line lands with the tagline
+  vo: [0.8, 4.4, 11.0, 14.9, 17.9, 22.8, 27.0, 32.4, 36.2, 39.8, 43.6, 49.4].map((at, i) => ({ src: V(i + 1), at, gain: 1.4 })),
   sfx: [
     { src: S("dawn-room"), at: 0, dur: 6, gain: 0.35, fadeIn: 1.0, fadeOut: 1.5 },
     { src: S("lamp-click"), at: 1.0, dur: 1, gain: 0.5 },
@@ -73,6 +76,14 @@ export const MASTER: Cut = {
   endCard: { at: 46.8, logoAt: 47.4, taglineAt: 49.6 },
 };
 
+// Arabic cut: same picture and sound, Majed's Saudi-dialect VO, «تكوين» spoken as the logo sweeps in
+export const MASTER_AR: Cut = {
+  ...MASTER, lang: "ar", tagline: "ذكاء البنية التحتية",
+  vo: [0.8, 4.4, 11.0, 14.9, 17.9, 22.8, 27.0, 32.4, 36.2, 39.8, 43.6, 47.8, 49.4].map((at, i) => ({ src: VA(i + 1), at, gain: 1.4 })),
+  captions: [{ text: "+40 مليون زائر  ·  +300 مدخل  ·  باريس 2024  ·  قطر 2022", from: 32.6, to: 35.9 },
+             { text: "شبكات الاتصالات  ·  ذكاء الحشود  ·  خدمات مراكز البيانات  ·  القيادة والتحكم", from: 36.2, to: 39.6 }],
+};
+
 // 20 s teaser: Fajr → pilgrims → watching → return → logo
 export const TEASER: Cut = {
   duration: 20,
@@ -82,7 +93,7 @@ export const TEASER: Cut = {
     { src: F("3C"), from: 6.7, to: 10.3, srcStart: 0, fade: 0.3, focusX: 0.6 },
     { src: F("5B"), from: 10.0, to: 14.2, srcStart: 0, fade: 0.4, focusX: 0.45 },
   ],
-  vo: [{ src: V(3), at: 3.5, gain: 1.4 }, { src: V(11), at: 10.6, gain: 1.4 }, { src: V(12), at: 15.0, gain: 1.4 }, { src: V(13), at: 16.0, gain: 1.4 }],
+  vo: [{ src: V(3), at: 3.5, gain: 1.4 }, { src: V(11), at: 10.6, gain: 1.4 }, { src: V(12), at: 16.0, gain: 1.4 }],
   sfx: [{ src: S("coffee-pour"), at: 0, dur: 3.6, gain: 0.5, fadeOut: 0.4 }, { src: S("logo-swell"), at: 14.0, dur: 4, gain: 0.5 }],
   music: [{ src: MUSIC, at: 0, srcStart: 30.0, dur: 20, gain: 0.5, fadeIn: 0.5, fadeOut: 1.5 }],
   captions: [],

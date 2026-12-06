@@ -105,6 +105,7 @@ const EndCard: React.FC<{ cut: Cut; portrait: boolean }> = ({ cut, portrait }) =
   const w = portrait ? 820 : 760;
   const edge = (1 - sweep) * 100;                          // % hidden from the left
   const glow = (1 - settle) * 26 + 6;
+  const ar = cut.lang === "ar";
   return (
     <AbsoluteFill style={{ opacity: out }}>
       <AbsoluteFill style={{ opacity: veil, backdropFilter: `blur(${veil * 14}px)`,
@@ -120,9 +121,10 @@ const EndCard: React.FC<{ cut: Cut; portrait: boolean }> = ({ cut, portrait }) =
             background: "linear-gradient(180deg, rgba(255,255,255,0), rgba(220,255,170,0.95), rgba(255,255,255,0))",
             boxShadow: "0 0 30px 10px rgba(132,194,37,0.55)" }} />
         </div>
-        <div style={{ fontFamily: BRAND.taglineFont, fontStyle: "italic", fontWeight: 500, fontSize: portrait ? 72 : 60, color: BRAND.taglineColor,
-          letterSpacing: `${0.02 + (1 - tag) * 0.1}em`, opacity: tag, transform: `translateY(${(1 - tag) * 12}px)`, textAlign: "center" }}>
-          {BRAND.tagline}
+        <div dir={ar ? "rtl" : "ltr"} style={{ fontFamily: ar ? "Tajawal" : BRAND.taglineFont, fontStyle: ar ? "normal" : "italic",
+          fontWeight: ar ? 700 : 500, fontSize: portrait ? (ar ? 66 : 72) : (ar ? 56 : 60), color: BRAND.taglineColor,
+          letterSpacing: ar ? 0 : `${0.02 + (1 - tag) * 0.1}em`, opacity: tag, transform: `translateY(${(1 - tag) * 12}px)`, textAlign: "center" }}>
+          {cut.tagline ?? BRAND.tagline}
         </div>
       </AbsoluteFill>
     </AbsoluteFill>
@@ -130,13 +132,14 @@ const EndCard: React.FC<{ cut: Cut; portrait: boolean }> = ({ cut, portrait }) =
 };
 
 // small gold proof line (Jost caps), lower third
-const Caption: React.FC<{ text: string; len: number; portrait: boolean }> = ({ text, len, portrait }) => {
+const Caption: React.FC<{ text: string; len: number; portrait: boolean; ar?: boolean }> = ({ text, len, portrait, ar }) => {
   const t = useCurrentFrame() / FPS;
   const a = Math.min(ramp(t, 0, 0.6), ramp(t, len - 0.6, len, 1, 0));
   return (
     <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "center", paddingBottom: portrait ? 360 : 110 }}>
-      <div style={{ fontFamily: "Jost", fontWeight: 500, fontSize: portrait ? 28 : 26, letterSpacing: `${0.2 - 0.04 * a}em`,
-        color: "#E5B94E", opacity: a, textAlign: "center", maxWidth: portrait ? 900 : 1820, lineHeight: 1.6,
+      <div dir={ar ? "rtl" : "ltr"} style={{ fontFamily: ar ? "Tajawal" : "Jost", fontWeight: ar ? 700 : 500, fontSize: portrait ? (ar ? 29 : 28) : (ar ? 32 : 26),
+        letterSpacing: ar ? 0 : `${0.2 - 0.04 * a}em`, wordSpacing: ar ? "0.1em" : undefined,
+        color: "#E5B94E", opacity: a, textAlign: "center", maxWidth: portrait ? (ar ? 1010 : 900) : 1820, lineHeight: 1.6,
         textShadow: "0 2px 18px rgba(0,0,0,0.7)" }}>{text}</div>
     </AbsoluteFill>
   );
@@ -194,7 +197,7 @@ export const Film: React.FC<{ cut: Cut }> = ({ cut }) => {
         <Grade />
         {(cut.captions ?? []).map((c, i) => (
           <Sequence key={`c${i}`} from={s2f(c.from)} durationInFrames={s2f(c.to - c.from)}>
-            <Caption text={c.text} len={c.to - c.from} portrait={portrait} />
+            <Caption text={c.text} len={c.to - c.from} portrait={portrait} ar={cut.lang === "ar"} />
           </Sequence>
         ))}
         <Sequence from={s2f(cut.endCard.at)}>

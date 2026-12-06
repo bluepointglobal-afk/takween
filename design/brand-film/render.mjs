@@ -15,6 +15,8 @@ const sh = (cmd, a) => { const r = spawnSync(cmd, a, { stdio: "inherit" }); if (
 const JOBS = [
   { id: "Master", file: k4 ? "brand-film-4k-16x9.mp4" : "brand-film-1080p-16x9.mp4", scale: k4 ? 2 : 1, crf: k4 ? 18 : 18, cut: "Master" },
   { id: "Vertical", file: "brand-film-1080x1920-9x16.mp4", scale: 1, crf: 20, cut: "Master" },
+  { id: "MasterAR", file: "brand-film-ar-1080p-16x9.mp4", scale: 1, crf: 18, cut: "MasterAR" },
+  { id: "VerticalAR", file: "brand-film-ar-1080x1920-9x16.mp4", scale: 1, crf: 20, cut: "MasterAR" },
   { id: "Teaser", file: "brand-film-teaser-15s-16x9.mp4", scale: 1, crf: 20, cut: "Teaser" },
   { id: "TeaserVertical", file: "brand-film-teaser-15s-9x16.mp4", scale: 1, crf: 20, cut: "Teaser" },
 ].filter((j) => !only.length || only.includes(j.id));
