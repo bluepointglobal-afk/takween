@@ -23,14 +23,18 @@ other fathers pray without worry, and lets him, too, come home to his own childr
 | 2B pilgrims under the gate | to worship in peace. | يتعبّدون بطمأنينة. |
 | 3A–3B command centre | So we watch over every step, every second, | عشان كذا نتابع كل خطوة… كل ثانية، |
 | 3C operator on the radio | so help is there before it is needed. | عشان المساعدة توصل… قبل لا يحتاجونها. |
-| 4A–4C the service, night, data centre | Day and night, we keep it all running, | ليل ونهار… نخلّي كل شي شغّال، |
+| 4A fibre cabinet, courtyard at night | We build the networks that connect every gate, | نبني الشبكات اللي تربط كل باب، |
+| 4B power and cooling room | the power and cooling that never fail, | والطاقة والتبريد اللي ما توقف، |
+| 4C data centre | the data centres that hold it all, | ومراكز البيانات اللي تحفظ كل شي، |
+| 4D command hub of a critical site | and we run them, day and night. | ونشغّلها… ليل ونهار. |
 | 5A elderly pilgrim | so a father can pray with a quiet heart, | عشان الأب يصلّي وقلبه مرتاح، |
 | 5B children run to him | and every family comes home safely. | وكل عيلة ترجع لبيتها بالسلامة. |
 | 6 logo | Takween. Infrastructure intelligence, for the moments that matter. | تكوين. ذكاء البنية التحتية… للحظات اللي تهمّ. |
 
 On screen during 4C: **40M+ visitors · 300+ entrances · Paris 2024 · Qatar 2022**
+On screen during 4D: **ICT Networks · Data Centres · Critical Power & Cooling · Command & Control**
 
-About 45 s. METRAS watermark on every frame. Sound: no sensor tick sounds; each sound effect placed on its action.
+About 50 s. METRAS watermark on every frame. Sound: no sensor tick sounds; each sound effect placed on its action.
 
 ## Shot list (cinematography)
 
@@ -57,14 +61,16 @@ Shallow depth of field, rack focus between foreground and subject, slow, deliber
 | 3B | Insert of the dashboard (made as real motion graphics, not AI) | slow push | screen | a gate on the flow map turns amber | soft alert tone |
 | 3C | Medium two-shot, 35 mm | slow lateral dolly | screen key plus practical desk lamps | he points to the screen; the authority operator beside him lifts the radio and speaks | radio click, short line |
 
-### Act 4: The service (28–37 s)
+### Act 4: The service (28–42 s)
 | Shot | Size / lens / angle | Camera | Light | Action | Sound |
 |---|---|---|---|---|---|
 | 4A | Wide, 24 mm, low, empty marble courtyard at night | slow crane down | sodium and white floodlights, wet-look marble reflections | he and a technician open a cabinet at the base of a pillar | night ambience |
-| 4B | Extreme close-up, 100 mm | locked off | torch light | fingers click a fibre connector; a green status LED lights | click |
+| 4A+ | Extreme close-up, 100 mm | locked off | torch light | fingers click a fibre connector into a network switch; its port lights turn green | click |
+| 4B | Medium wide, 35 mm, plant room | slow lateral dolly | cool overhead light, green and amber indicator lights | he walks past rows of UPS cabinets and a chiller, checks a control panel, nods | deep electrical hum, airflow |
 | 4C | Medium, 35 mm, data-centre aisle | slow dolly beside him | cool white with blue rack LEDs | he checks a rack on his laptop; on screen: 40M+ · 300+ · Paris 2024 · Qatar 2022 | server hum |
+| 4D | Wide, 24 mm, secure command hub of a critical site | slow push-in | dark room, large video wall, desk practicals | operators in thobes at their consoles; he walks in and joins them; on screen: the four service lines | room tone, music builds |
 
-### Act 5: Return (37–45 s)
+### Act 5: Return (42–50 s)
 | Shot | Size / lens / angle | Camera | Light | Action | Sound |
 |---|---|---|---|---|---|
 | 5A | Close-up, 85 mm, shallow focus | slow push | golden hour, sun flare | an elderly pilgrim in ihram smiles, eyes closed, at peace | music swells |
@@ -75,5 +81,5 @@ Shallow depth of field, rack focus between foreground and subject, slow, deliber
 Natural film grain, no artificial warm wash.
 
 ## Cost (approximate)
-12 stills on nano-banana-pro 2K ($0.15) = $1.80 · 12 clips of 4 s on Veo 3.1 Fast 720p (≈ $0.40) = $4.80 · dashboard insert made in the edit = $0.
-**≈ $6.60** for this pass (Veo 3.1 at 1080p instead: ≈ $11.40). Stills are shown for approval before any video.
+14 stills on nano-banana-pro 2K ($0.15) = $2.10 · 14 clips of 4 s on Veo 3.1 Fast 720p (≈ $0.40) = $5.60 · dashboard insert made in the edit = $0.
+**≈ $7.70** for this pass (Veo 3.1 at 1080p instead: ≈ $13.30). Stills are shown for approval before any video.
