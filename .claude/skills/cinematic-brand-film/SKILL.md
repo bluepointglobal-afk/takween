@@ -16,6 +16,9 @@ BRIEF → STORY (6–8 beats) → REFERENCES → KEYFRAMES → [review] → SHOT
 
 ## 0. Rules that are not optional
 
+**Read `reference/learnings.md` first.** It lists the lessons from the Takween film: the order of the gates,
+local casting, no invented real architecture, motion physics, voices, the bilingual cut.
+
 1. **Quote before you spend. Every paid call.** Before any image/video/music generation, tell the user the
    model, the tier, the count and the estimated cost in their currency, and wait for a yes. Never pick the top
    tier on your own. A first pass is a *draft*: cheapest model that proves the idea, 720p, 5 s shots.
@@ -112,5 +115,6 @@ prediction id, prompt), and a README with the shot table and the honest resoluti
 - `template/` — copy to `design/brand-film/`, `npm install`, then fill `gen/brief.py` (story, people, prompts, VO, score, SFX)
   and `src/timeline.ts` (BRAND + the cut). `gen/generate.py` quotes before spending; `render.mjs` has --draft / --4k / --audio-only.
   Steps: `template/README.md`. Full worked example: `design/brand-film/` (NoorStudio).
+- `reference/learnings.md` — lessons from the Takween film (EN and Saudi Arabic): read before starting.
 - `reference/prompting.md` — prompt patterns for refs, keyframes, motion, music, SFX.
 - `reference/costs.md` — tiers, approximate prices, the draft→final ladder.
